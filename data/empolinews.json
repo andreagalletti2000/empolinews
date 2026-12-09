@@ -1,0 +1,574 @@
+{
+ "stato": "ok",
+ "messaggio": "108 titoli letti",
+ "controllo": "2026-12-09T17:05:51+00:00",
+ "pagine": {
+  "/": 76,
+  "/categoria/news": 55,
+  "/categoria/sport": 55,
+  "/categoria/cosa-fare": 55
+ },
+ "ultimo_ok": "2026-12-09T17:05:51+00:00",
+ "voci": [
+  {
+   "id": 122999,
+   "titolo": "Empoli-Südtirol, cambia la viabilità nella zona dello stadio: le strade chiuse",
+   "url": "https://www.empoli.news/news/empoli-sudtirol-cambia-la-viabilita-nella-zona-dello-stadio-le-strade-chiuse-122999",
+   "categoria": "viabilità",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122995,
+   "titolo": "SR 429, terzo lotto tra Castelfiorentino e Certaldo: la Lega incalza Regione e Comune",
+   "url": "https://www.empoli.news/news/sr-429-terzo-lotto-tra-castelfiorentino-e-certaldo-la-lega-incalza-regione-e-comune-122995",
+   "categoria": "sr 429",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122992,
+   "titolo": "Non prendere mai per oro colato quello che dice l'AI",
+   "url": "https://www.empoli.news/news/non-prendere-mai-per-oro-colato-quello-che-dice-lai-122992",
+   "categoria": "cybermarket",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122990,
+   "titolo": "Empoli, birdwatching invernale ad Arnovecchio: ultima visita dell'anno",
+   "url": "https://www.empoli.news/news/empoli-birdwatching-invernale-ad-arnovecchio-ultima-visita-dellanno-122990",
+   "categoria": "birdwatching",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122989,
+   "titolo": "Empoli, mercati straordinari di Natale il 13 e 20 dicembre: cambia la viabilità",
+   "url": "https://www.empoli.news/news/empoli-mercati-straordinari-di-natale-il-13-e-20-dicembre-cambia-la-viabilita-122989",
+   "categoria": "modifiche alla viabilità",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122983,
+   "titolo": "Empoli, investita da un'auto: coinvolta una donna di 76 anni",
+   "url": "https://www.empoli.news/news/empoli-investita-da-unauto-coinvolta-una-donna-di-76-anni-122983",
+   "categoria": "incidente",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122979,
+   "titolo": "Cisterna di GPL ribaltata sull'A1: autostrada riaperta in entrambe le direzioni dopo oltre 27 ore",
+   "url": "https://www.empoli.news/news/cisterna-di-gpl-ribaltata-sulla1-autostrada-riaperta-in-entrambe-le-direzioni-dopo-oltre-27-ore-122979",
+   "categoria": "viabilità ripristinata",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122976,
+   "titolo": "SR 429 bis, lavori da rifare: nuova chiusura, traffico interdetto e deviato lungo il vecchio tracciato",
+   "url": "https://www.empoli.news/news/sr-429-bis-lavori-da-rifare-nuova-chiusura-traffico-interdetto-e-deviato-lungo-il-vecchio-tracciato-122976",
+   "categoria": "429 bis",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122969,
+   "titolo": "A1, si ribalta una cisterna di GPL: autostrada chiusa tra Valdarno e Incisa-Reggello",
+   "url": "https://www.empoli.news/news/a1-si-ribalta-una-cisterna-di-gpl-autostrada-chiusa-tra-valdarno-e-incisa-reggello-122969",
+   "categoria": "incidente nella notte",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122967,
+   "titolo": "L'Use Rosa Scotti batte Napoli e conquista il pass per la Coppa Italia",
+   "url": "https://www.empoli.news/news/luse-rosa-scotti-batte-napoli-e-conquista-il-pass-per-la-coppa-italia-122967",
+   "categoria": "serie a2 femminile",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122960,
+   "titolo": "Empoli, vittoria sfumata nel finale: a Chiavari finisce 1-1 con la Virtus Entella",
+   "url": "https://www.empoli.news/news/empoli-vittoria-sfumata-nel-finale-a-chiavari-finisce-1-1-con-la-virtus-entella-122960",
+   "categoria": "serie b",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122952,
+   "titolo": "Certaldo, spettacolo di downhill urbano tra le vie del borgo medievale",
+   "url": "https://www.empoli.news/news/certaldo-spettacolo-di-downhill-urbano-tra-le-vie-del-borgo-medievale-122952",
+   "categoria": "downhill",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122944,
+   "titolo": "Il Gialloblu Castelfiorentino prosegue inarrestabile la corsa: 49-56 il finale sul campo del Gea",
+   "url": "https://www.empoli.news/news/il-gialloblu-castelfiorentino-prosegue-inarrestabile-la-corsa-49-56-il-finale-sul-campo-del-gea-122944",
+   "categoria": "serie c femminile",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122943,
+   "titolo": "L'Abc Solettificio Manetti espugna Montevarchi 73-81 e porta a casa l'undicesimo successo consecutivo",
+   "url": "https://www.empoli.news/news/labc-solettificio-manetti-espugna-montevarchi-73-81-e-porta-a-casa-lundicesimo-successo-consecutivo-122943",
+   "categoria": "serie c maschile",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122942,
+   "titolo": "L'Use Computer Gross riparte sulle spalle di Saltykov",
+   "url": "https://www.empoli.news/news/luse-computer-gross-riparte-sulle-spalle-di-saltykov-122942",
+   "categoria": "serie b interregionale",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122940,
+   "titolo": "Fucecchio, maxi abbandono di rifiuti sotto il ponte dell'Arno: indagini in corso",
+   "url": "https://www.empoli.news/news/fucecchio-maxi-abbandono-di-rifiuti-sotto-il-ponte-dellarno-indagini-in-corso-122940",
+   "categoria": "degrado ambientale",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122936,
+   "titolo": "Cèramica 2026, a Montelupo Fiorentino arriva la Fabbrica delle Mani",
+   "url": "https://www.empoli.news/news/ceramica-2026-a-montelupo-fiorentino-arriva-la-fabbrica-delle-mani-122936",
+   "categoria": "eventi natalizi",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122935,
+   "titolo": "Empoli, Gherardo Colombo chiude l'edizione 2026 del festival Battiti",
+   "url": "https://www.empoli.news/news/empoli-gherardo-colombo-chiude-ledizione-2026-del-festival-battiti-122935",
+   "categoria": "cultura della legalità",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122934,
+   "titolo": "Empoli, progetto PIUMA, attivi i box accessibili: più libertà per le persone con disabilità",
+   "url": "https://www.empoli.news/news/empoli-progetto-piuma-attivi-i-box-accessibili-piu-liberta-per-le-persone-con-disabilita-122934",
+   "categoria": "piuma",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122928,
+   "titolo": "San Miniato, torna la Mezza Maratona dell'8 dicembre: le novità della quindicesima edizione",
+   "url": "https://www.empoli.news/news/san-miniato-torna-la-mezza-maratona-dell8-dicembre-le-novita-della-quindicesima-edizione-122928",
+   "categoria": "podismo",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122923,
+   "titolo": "L'Abc Solettificio Manetti espugna il parquet di Valdelsa 50-70 e continua a correre",
+   "url": "https://www.empoli.news/news/labc-solettificio-manetti-espugna-il-parquet-di-valdelsa-50-70-e-continua-a-correre-122923",
+   "categoria": "serie c maschile",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122913,
+   "titolo": "Natale a Castelfiorentino, tutto pronto per la grande parata: eventi e iniziative per il commercio locale",
+   "url": "https://www.empoli.news/news/natale-a-castelfiorentino-tutto-pronto-per-la-grande-parata-eventi-e-iniziative-per-il-commercio-locale-122913",
+   "categoria": "natale castellano",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122907,
+   "titolo": "Empoli, Alessio Bianucci sindaco per un giorno: dalla fascia tricolore alle richieste dei cittadini",
+   "url": "https://www.empoli.news/news/empoli-alessio-bianucci-sindaco-per-un-giorno-dalla-fascia-tricolore-alle-richieste-dei-cittadini-122907",
+   "categoria": "cittadinanza attiva",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122906,
+   "titolo": "Risparmio gestito in Italia: numeri, abitudini e tendenze del settore",
+   "url": "https://www.empoli.news/news/risparmio-gestito-in-italia-numeri-abitudini-e-tendenze-del-settore-122906",
+   "categoria": "fondi comuni",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122902,
+   "titolo": "La Misericordia di Empoli celebra l'8 dicembre con un presepe a grandezza naturale",
+   "url": "https://www.empoli.news/news/la-misericordia-di-empoli-celebra-l8-dicembre-con-un-presepe-a-grandezza-naturale-122902",
+   "categoria": "festa dell'immacolata",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122900,
+   "titolo": "Empoli e Capraia e Limite portano in Vaticano un presepe in cristallo soffiato",
+   "url": "https://www.empoli.news/news/empoli-e-capraia-e-limite-portano-in-vaticano-un-presepe-in-cristallo-soffiato-122900",
+   "categoria": "tradizioni natalizie",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122895,
+   "titolo": "Programma esiti, Giani e Monni: ''Sanità toscana solida. Difendiamo la sanità pubblica''",
+   "url": "https://www.empoli.news/news/programma-esiti-giani-e-monni-sanita-toscana-solida-difendiamo-la-sanita-pubblica-122895",
+   "categoria": "sanità",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122891,
+   "titolo": "Empoli, Paolina Mastroberti va in pensione dopo 23 anni di servizio in Comune",
+   "url": "https://www.empoli.news/news/empoli-paolina-mastroberti-va-in-pensione-dopo-23-anni-di-servizio-in-comune-122891",
+   "categoria": "in pensione",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122890,
+   "titolo": "Fucecchio, l'arte delle Infiorate diventa Patrimonio dell'Umanità UNESCO",
+   "url": "https://www.empoli.news/news/fucecchio-larte-delle-infiorate-diventa-patrimonio-dellumanita-unesco-122890",
+   "categoria": "patrimonio unesco",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122884,
+   "titolo": "Cerreto Guidi, torna la Via dei Presepi: il borgo mediceo diventa un museo a cielo aperto",
+   "url": "https://www.empoli.news/news/cerreto-guidi-torna-la-via-dei-presepi-il-borgo-mediceo-diventa-un-museo-a-cielo-aperto-122884",
+   "categoria": "natale 2026",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122882,
+   "titolo": "Empoli e Vinci premiano Giampaolo Bastianoni, campione del mondo di hockey inline a soli 16 anni",
+   "url": "https://www.empoli.news/news/empoli-e-vinci-premiano-giampaolo-bastianoni-campione-del-mondo-di-hockey-inline-a-soli-16-anni-122882",
+   "categoria": "successi sportivi",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122879,
+   "titolo": "AI in azienda: il valore dei dati che non stai usando",
+   "url": "https://www.empoli.news/news/ai-in-azienda-il-valore-dei-dati-che-non-stai-usando-122879",
+   "categoria": "cybermarket",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122878,
+   "titolo": "Castelfiorentino, arrestato per la presunta violazione del divieto di avvicinamento",
+   "url": "https://www.empoli.news/news/castelfiorentino-arrestato-per-la-presunta-violazione-del-divieto-di-avvicinamento-122878",
+   "categoria": "arresto",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122873,
+   "titolo": "Capraia e Limite, sorpreso a forzare la cassa del Löwengrube: arrestato",
+   "url": "https://www.empoli.news/news/capraia-e-limite-sorpreso-a-forzare-la-cassa-del-lowengrube-arrestato-122873",
+   "categoria": "tentativo di furto",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122867,
+   "titolo": "Natale a Certaldo, la magia del Decameron: un dicembre ricco di appuntamenti tra gusto, musica, spettacoli e tradizioni",
+   "url": "https://www.empoli.news/news/natale-a-certaldo-la-magia-del-decameron-un-dicembre-ricco-di-appuntamenti-tra-gusto-musica-spettacoli-e-tradizioni-122867",
+   "categoria": "natale 2026",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122865,
+   "titolo": "Empoli, la cerimonia del 'Sant'Andrea d’Oro' incanta il grande pubblico. L'impresa empolese tra emozioni e traguardi",
+   "url": "https://www.empoli.news/news/empoli-la-cerimonia-del-santandrea-doro-incanta-il-grande-pubblico-limpresa-empolese-tra-emozioni-e-traguardi-122865",
+   "categoria": "Sant'Andrea d’Oro",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122864,
+   "titolo": "Empoli, una sala stampa intitolata a Francesca Pinochi: l'annuncio del sindaco",
+   "url": "https://www.empoli.news/news/empoli-una-sala-stampa-intitolata-a-francesca-pinochi-lannuncio-del-sindaco-122864",
+   "categoria": "il ricordo",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122863,
+   "titolo": "Empoli, Sant'Andrea d'Oro 2026: premiati sei protagonisti dell'imprenditoria locale",
+   "url": "https://www.empoli.news/news/empoli-santandrea-doro-2026-premiati-sei-protagonisti-dellimprenditoria-locale-122863",
+   "categoria": "onorificenze",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122853,
+   "titolo": "San Miniato, incendio al nido d'infanzia di Roffia: struttura chiusa",
+   "url": "https://www.empoli.news/news/san-miniato-incendio-al-nido-dinfanzia-di-roffia-struttura-chiusa-122853",
+   "categoria": "incendio",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122850,
+   "titolo": "Empoli, il Centro Busoni presenta la stagione concertistica 2027: nove appuntamenti con la grande musica",
+   "url": "https://www.empoli.news/news/empoli-il-centro-busoni-presenta-la-stagione-concertistica-2027-nove-appuntamenti-con-la-grande-musica-122850",
+   "categoria": "cultura e musica",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122845,
+   "titolo": "Empoli, emergenza freddo: nuovi locali con il Rifugio San Giovanni Battista",
+   "url": "https://www.empoli.news/news/empoli-emergenza-freddo-nuovi-locali-con-il-rifugio-san-giovanni-battista-122845",
+   "categoria": "rifugio San Giovanni Battista",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122842,
+   "titolo": "Natale a Montespertoli: si parte il 30 novembre, giorno di Sant'Andrea",
+   "url": "https://www.empoli.news/news/natale-a-montespertoli-si-parte-il-30-novembre-giorno-di-santandrea-122842",
+   "categoria": "natale 2026",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122841,
+   "titolo": "Certaldo, la mountain bike scende dal Castello: arriva la Tuscany Urban Cup",
+   "url": "https://www.empoli.news/news/certaldo-la-mountain-bike-scende-dal-castello-arriva-la-tuscany-urban-cup-122841",
+   "categoria": "Tuscany Urban Cup",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122840,
+   "titolo": "Poggibonsi, Campostaggia: avviato il percorso di chiusura del punto nascita",
+   "url": "https://www.empoli.news/news/poggibonsi-campostaggia-avviato-il-percorso-di-chiusura-del-punto-nascita-122840",
+   "categoria": "punto nascita",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122839,
+   "titolo": "Saldi invernali 2027 in Toscana: ecco quando iniziano e quanto durano",
+   "url": "https://www.empoli.news/news/saldi-invernali-2027-in-toscana-ecco-quando-iniziano-e-quanto-durano-122839",
+   "categoria": "saldi",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122831,
+   "titolo": "Il Gialloblu Castelfiorentino supera Terranuova 52-43 e prosegue la corsa",
+   "url": "https://www.empoli.news/news/il-gialloblu-castelfiorentino-supera-terranuova-52-43-e-prosegue-la-corsa-122831",
+   "categoria": "serie c femminile",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122830,
+   "titolo": "Use Rosa Scotti, a Matelica arriva la prima sconfitta stagionale",
+   "url": "https://www.empoli.news/news/use-rosa-scotti-a-matelica-arriva-la-prima-sconfitta-stagionale-122830",
+   "categoria": "serie a2 femminile",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122829,
+   "titolo": "Empoli-Hellas Verona 2-2: azzurri raggiunti nel finale",
+   "url": "https://www.empoli.news/news/empoli-hellas-verona-2-2-azzurri-raggiunti-nel-finale-122829",
+   "categoria": "serie b",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122821,
+   "titolo": "Avvocati di Empoli e della Valdelsa, oltre 300 ospiti alla Cena di Gala",
+   "url": "https://www.empoli.news/news/avvocati-di-empoli-e-della-valdelsa-oltre-300-ospiti-alla-cena-di-gala-122821",
+   "categoria": "cena di gala",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122819,
+   "titolo": "Empoli, nasce il percorso per un Patto per la Cultura: pubblico e privato insieme per il futuro della città",
+   "url": "https://www.empoli.news/news/empoli-nasce-il-percorso-per-un-patto-per-la-cultura-pubblico-e-privato-insieme-per-il-futuro-della-citta-122819",
+   "categoria": "politiche culturali",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122818,
+   "titolo": "San Miniato, ampliamento del parcheggio del Cencione: approvato il progetto da 3,5 milioni di euro",
+   "url": "https://www.empoli.news/news/san-miniato-ampliamento-del-parcheggio-del-cencione-approvato-il-progetto-da-35-milioni-di-euro-122818",
+   "categoria": "lavori pubblici",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122809,
+   "titolo": "Empoli, i Concerti di Sant'Andrea si chiudono con un omaggio a San Francesco",
+   "url": "https://www.empoli.news/news/empoli-i-concerti-di-santandrea-si-chiudono-con-un-omaggio-a-san-francesco-122809",
+   "categoria": "cultura e musica",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122808,
+   "titolo": "Empoli, la RSA Vincenzo Chiarugi premiata a Roma con il Bollino RosaArgento",
+   "url": "https://www.empoli.news/news/empoli-la-rsa-vincenzo-chiarugi-premiata-a-roma-con-il-bollino-rosaargento-122808",
+   "categoria": "il premio",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122801,
+   "titolo": "Empoli, a Giovanni Veronesi il primo Premio Cinematografico ''Città di Empoli''",
+   "url": "https://www.empoli.news/news/empoli-a-giovanni-veronesi-il-primo-premio-cinematografico-citta-di-empoli-122801",
+   "categoria": "cinema e cultura",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122800,
+   "titolo": "Femminicidio a Ponte Buggianese, uccisa una ragazza di 23 anni: il compagno si getta dallo stesso viadotto del caso Lorena Isceri",
+   "url": "https://www.empoli.news/news/femminicidio-a-ponte-buggianese-uccisa-una-ragazza-di-23-anni-il-compagno-si-getta-dallo-stesso-viadotto-del-caso-lorena-isceri-122800",
+   "categoria": "femminicidio",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122799,
+   "titolo": "Empoli-Hellas Verona allo stadio 'Carlo Castellani': come cambia la viabilità",
+   "url": "https://www.empoli.news/news/empoli-hellas-verona-allo-stadio-carlo-castellani-come-cambia-la-viabilita-122799",
+   "categoria": "castellani",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122788,
+   "titolo": "Cerreto Guidi, rifiuti abbandonati lungo le strade: proseguono i controlli",
+   "url": "https://www.empoli.news/news/cerreto-guidi-rifiuti-abbandonati-lungo-le-strade-proseguono-i-controlli-122788",
+   "categoria": "ambiente e territorio",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122782,
+   "titolo": "Empoli contro la violenza sulle donne: due nuove panchine rosse e studenti in piazza",
+   "url": "https://www.empoli.news/news/empoli-contro-la-violenza-sulle-donne-due-nuove-panchine-rosse-e-studenti-in-piazza-122782",
+   "categoria": "25 novembre",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122776,
+   "titolo": "Castelfiorentino, gli studenti dell'Enriques in campo contro la violenza sulle donne",
+   "url": "https://www.empoli.news/news/castelfiorentino-gli-studenti-dellenriques-in-campo-contro-la-violenza-sulle-donne-122776",
+   "categoria": "25 novembre",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122775,
+   "titolo": "Montespertoli festeggia Sant'Andrea, ''L'Uccellino'' di Andrea Nicita entra in municipio",
+   "url": "https://www.empoli.news/news/montespertoli-festeggia-santandrea-luccellino-di-andrea-nicita-entra-in-municipio-122775",
+   "categoria": "festa patronale",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122772,
+   "titolo": "Violenza sulle donne in Toscana, in un anno 3.853 nuovi percorsi nei centri antiviolenza",
+   "url": "https://www.empoli.news/news/violenza-sulle-donne-in-toscana-in-un-anno-3853-nuovi-percorsi-nei-centri-antiviolenza-122772",
+   "categoria": "25 novembre",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122771,
+   "titolo": "Empoli, a Benevento finisce 5-0. Gli azzurri restano ultimi",
+   "url": "https://www.empoli.news/news/empoli-a-benevento-finisce-5-0-gli-azzurri-restano-ultimi-122771",
+   "categoria": "serie b",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122761,
+   "titolo": "Empoli, Aquatempra vince il Trofeo Azzurrissimo con 53 medaglie",
+   "url": "https://www.empoli.news/news/empoli-aquatempra-vince-il-trofeo-azzurrissimo-con-53-medaglie-122761",
+   "categoria": "nuoto giovanile",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122759,
+   "titolo": "Certaldo, tre presepi per celebrare il Natale tra tradizione, storia e spettacolo",
+   "url": "https://www.empoli.news/news/certaldo-tre-presepi-per-celebrare-il-natale-tra-tradizione-storia-e-spettacolo-122759",
+   "categoria": "presepi",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122747,
+   "titolo": "Empoli, letture e teatro al San Giuseppe contro la violenza sulle donne",
+   "url": "https://www.empoli.news/news/empoli-letture-e-teatro-al-san-giuseppe-contro-la-violenza-sulle-donne-122747",
+   "categoria": "25 novembre",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122745,
+   "titolo": "Addio a Francesca Pinochi, giornalista e assessora. Aveva 54 anni",
+   "url": "https://www.empoli.news/news/addio-a-francesca-pinochi-giornalista-e-assessora-aveva-54-anni-122745",
+   "categoria": "il lutto",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122744,
+   "titolo": "Interruzione idrica programmata nel comune di Certaldo",
+   "url": "https://www.empoli.news/news/interruzione-idrica-programmata-nel-comune-di-certaldo-122744",
+   "categoria": "mancanza acqua",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122742,
+   "titolo": "Come scegliere un consulente AI (e riconoscere chi vende solo fumo)",
+   "url": "https://www.empoli.news/news/come-scegliere-un-consulente-ai-e-riconoscere-chi-vende-solo-fumo-122742",
+   "categoria": "Cybermarket",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122733,
+   "titolo": "L'Use Computer Gross sogna, Marchini la risveglia",
+   "url": "https://www.empoli.news/news/luse-computer-gross-sogna-marchini-la-risveglia-122733",
+   "categoria": "serie b interregionale",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122731,
+   "titolo": "Use Rosa Scotti, le biancorosse tornano in campo dopo la lunga sosta e battono Salerno",
+   "url": "https://www.empoli.news/news/use-rosa-scotti-le-biancorosse-tornano-in-campo-dopo-la-lunga-sosta-e-battono-salerno-122731",
+   "categoria": "serie a2 femminile",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122721,
+   "titolo": "Empoli, il Premio Pozzale a Dario Ferrari, Paolo Fonzi e Niccolò Zancan",
+   "url": "https://www.empoli.news/news/empoli-il-premio-pozzale-a-dario-ferrari-paolo-fonzi-e-niccolo-zancan-122721",
+   "categoria": "premio pozzale",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122720,
+   "titolo": "L'Abc Solettificio Manetti espugna Valdisieve 67-76 e porta ad otto la striscia di vittorie consecutive",
+   "url": "https://www.empoli.news/news/labc-solettificio-manetti-espugna-valdisieve-67-76-e-porta-ad-otto-la-striscia-di-vittorie-consecutive-122720",
+   "categoria": "serie c maschile",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122719,
+   "titolo": "Il Gialloblu Castelfiorentino vince a Porcari e firma il quarto successo di fila",
+   "url": "https://www.empoli.news/news/il-gialloblu-castelfiorentino-vince-a-porcari-e-firma-il-quarto-successo-di-fila-122719",
+   "categoria": "serie c femminile",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122717,
+   "titolo": "Empoli-Pisa 0-1, Pittarello decide il derby al Castellani dopo due minuti",
+   "url": "https://www.empoli.news/news/empoli-pisa-0-1-pittarello-decide-il-derby-al-castellani-dopo-due-minuti-122717",
+   "categoria": "serie b",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122705,
+   "titolo": "Empoli vista dai bambini, inaugurata in piazza Don Minzoni la mappa della città",
+   "url": "https://www.empoli.news/news/empoli-vista-dai-bambini-inaugurata-in-piazza-don-minzoni-la-mappa-della-citta-122705",
+   "categoria": "scuola e diritti",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122704,
+   "titolo": "L'Abc Castelfiorentino compie 60 anni, le glorie gialloblù tornano in campo al PalaBetti",
+   "url": "https://www.empoli.news/news/labc-castelfiorentino-compie-60-anni-le-glorie-gialloblu-tornano-in-campo-al-palabetti-122704",
+   "categoria": "60 anni gialloblù",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122683,
+   "titolo": "Empoli, a ''Scomode'' le voci delle donne che hanno vissuto la violenza",
+   "url": "https://www.empoli.news/news/empoli-a-scomode-le-voci-delle-donne-che-hanno-vissuto-la-violenza-122683",
+   "categoria": "violenza di genere",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122679,
+   "titolo": "Cisterne 1000 litri: quali scegliere per lo stoccaggio e il trasporto dei liquidi",
+   "url": "https://www.empoli.news/news/cisterne-1000-litri-quali-scegliere-per-lo-stoccaggio-e-il-trasporto-dei-liquidi-122679",
+   "categoria": "cisterne per liquidi",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122678,
+   "titolo": "Nel giorno del santo patrono di Empoli, al Museo della Collegiata arriva ''Il Patto delle Sette Ombre''",
+   "url": "https://www.empoli.news/news/nel-giorno-del-santo-patrono-di-empoli-al-museo-della-collegiata-arriva-il-patto-delle-sette-ombre-122678",
+   "categoria": "collegiata",
+   "visto": "2026-12-09T17:05:51+00:00"
+  },
+  {
+   "id": 122659,
+   "titolo": "Montespertoli, torna OLEA: tre giorni dedicati all'olio nuovo tra degustazioni, cooking class e mercati",
+   "url": "https://www.empoli.news/news/montespertoli-torna-olea-tre-giorni-dedicati-allolio-nuovo-tra-degustazioni-cooking-class-e-mercati-122659",
+   "categoria": "olea",
+   "visto": "2026-12-09T17:05:51+00:00"
+  }
+ ]
+}
