@@ -1,0 +1,67 @@
+name: Titoli empoli.news
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: empolinews
+  cancel-in-progress: false
+
+jobs:
+  leggi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Browser
+        run: |
+          pip install -q -r scripts/requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Leggi i titoli
+        id: leggi
+        continue-on-error: true
+        run: python scripts/leggi.py
+
+      - name: Salva i dati
+        run: |
+          git config user.name "empolinews-bot"
+          git config user.email "empolinews-bot@users.noreply.github.com"
+          git add data/empolinews.json data/feed.xml 2>/dev/null || true
+          if git diff --cached --quiet; then echo "nessuna novità"; else git commit -q -m "Titoli empoli.news $(date -u +%F\ %H:%M)" && git push -q; fi
+
+      # controllo della grafica: se i titoli non si trovano piu' si apre una segnalazione (una sola) e la routine fallisce
+      - name: Controllo grafica del sito
+        if: steps.leggi.outcome != 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          aperte=$(gh issue list --label grafica --state open --json number --jq 'length')
+          if [ "$aperte" = "0" ]; then
+            gh label create grafica --color D93F0B --description "empoli.news ha cambiato grafica" 2>/dev/null || true
+            gh issue create --label grafica --title "empoli.news: titoli non trovati, controllare la grafica" \
+              --body "La lettura delle $(date -u +%F\ %H:%M) ha trovato troppo pochi titoli. Dettagli in data/empolinews.json (campo pagine). Probabilmente il sito ha cambiato grafica: va aggiornato scripts/leggi.py. Nel frattempo l'app mostra gli ultimi titoli letti."
+          fi
+          exit 1
+
+      - name: Chiudi la segnalazione quando torna tutto a posto
+        if: steps.leggi.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in $(gh issue list --label grafica --state open --json number --jq '.[].number'); do
+            gh issue close "$n" --comment "Lettura tornata regolare il $(date -u +%F\ %H:%M)."
+          done
