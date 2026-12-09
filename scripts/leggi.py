@@ -36,8 +36,10 @@ def leggi_pagine():
         for percorso in PAGINE:
             n = 0
             try:
-                pg.goto(BASE + percorso, wait_until='domcontentloaded', timeout=45000)
-                pg.wait_for_selector('h3 a[href^="/news/"]', timeout=25000)
+                # la home e' pesante: basta che la pagina inizi a caricarsi, poi si aspettano i titoli
+                pg.goto(BASE + percorso, wait_until='commit', timeout=60000)
+                pg.wait_for_selector('h3 a[href^="/news/"]', state='attached', timeout=40000)
+                pg.wait_for_timeout(2500)  # gli elenchi arrivano a blocchi
                 voci = pg.eval_on_selector_all('div.entry', '''els => els.map(e => {
                     const t = e.querySelector('.entry-title a, h3 a, h4 a');
                     const c = e.querySelector('.entry-categories a');
