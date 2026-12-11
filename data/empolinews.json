@@ -1,15 +1,43 @@
 {
  "stato": "ok",
  "messaggio": "108 titoli letti",
- "controllo": "2026-12-10T23:39:37+00:00",
+ "controllo": "2026-12-11T12:19:50+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-10T23:39:37+00:00",
+ "ultimo_ok": "2026-12-11T12:19:50+00:00",
  "voci": [
+  {
+   "id": 123032,
+   "titolo": "Sequestro di persona ed estorsione: operazione dei Carabinieri anche a Empoli, quattro fermati",
+   "url": "https://www.empoli.news/news/sequestro-di-persona-ed-estorsione-operazione-dei-carabinieri-anche-a-empoli-quattro-fermati-123032",
+   "categoria": "sequestro di persona",
+   "visto": "2026-12-11T12:19:50+00:00"
+  },
+  {
+   "id": 123030,
+   "titolo": "San Miniato, 22 nuove assunzioni in Comune nel 2026: altre tre entro fine anno",
+   "url": "https://www.empoli.news/news/san-miniato-22-nuove-assunzioni-in-comune-nel-2026-altre-tre-entro-fine-anno-123030",
+   "categoria": "personale comunale",
+   "visto": "2026-12-11T12:19:50+00:00"
+  },
+  {
+   "id": 123029,
+   "titolo": "Fucecchio, la comunità cinese dona 2.600 euro all'associazione Semplicemente Odv",
+   "url": "https://www.empoli.news/news/fucecchio-la-comunita-cinese-dona-2600-euro-allassociazione-semplicemente-odv-123029",
+   "categoria": "solidarietà",
+   "visto": "2026-12-11T12:19:50+00:00"
+  },
+  {
+   "id": 123027,
+   "titolo": "Empoli, teatro Il Ferruccio: avanzano i lavori e prosegue la campagna ''Adotta una Poltrona''",
+   "url": "https://www.empoli.news/news/empoli-teatro-il-ferruccio-avanzano-i-lavori-e-prosegue-la-campagna-adotta-una-poltrona-123027",
+   "categoria": "cultura e partecipazione",
+   "visto": "2026-12-11T12:19:50+00:00"
+  },
   {
    "id": 123016,
    "titolo": "L'Use Computer Gross espugna il campo dell'Ostiense: decisivo Baldacci",
@@ -105,7 +133,7 @@
    "id": 122969,
    "titolo": "A1, si ribalta una cisterna di GPL: autostrada chiusa tra Valdarno e Incisa-Reggello",
    "url": "https://www.empoli.news/news/a1-si-ribalta-una-cisterna-di-gpl-autostrada-chiusa-tra-valdarno-e-incisa-reggello-122969",
-   "categoria": "incidente nella notte",
+   "categoria": "Video",
    "visto": "2026-12-09T17:05:51+00:00"
   },
   {
@@ -540,34 +568,6 @@
    "titolo": "Empoli, il Premio Pozzale a Dario Ferrari, Paolo Fonzi e Niccolò Zancan",
    "url": "https://www.empoli.news/news/empoli-il-premio-pozzale-a-dario-ferrari-paolo-fonzi-e-niccolo-zancan-122721",
    "categoria": "premio pozzale",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122720,
-   "titolo": "L'Abc Solettificio Manetti espugna Valdisieve 67-76 e porta ad otto la striscia di vittorie consecutive",
-   "url": "https://www.empoli.news/news/labc-solettificio-manetti-espugna-valdisieve-67-76-e-porta-ad-otto-la-striscia-di-vittorie-consecutive-122720",
-   "categoria": "serie c maschile",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122719,
-   "titolo": "Il Gialloblu Castelfiorentino vince a Porcari e firma il quarto successo di fila",
-   "url": "https://www.empoli.news/news/il-gialloblu-castelfiorentino-vince-a-porcari-e-firma-il-quarto-successo-di-fila-122719",
-   "categoria": "serie c femminile",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122717,
-   "titolo": "Empoli-Pisa 0-1, Pittarello decide il derby al Castellani dopo due minuti",
-   "url": "https://www.empoli.news/news/empoli-pisa-0-1-pittarello-decide-il-derby-al-castellani-dopo-due-minuti-122717",
-   "categoria": "serie b",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122705,
-   "titolo": "Empoli vista dai bambini, inaugurata in piazza Don Minzoni la mappa della città",
-   "url": "https://www.empoli.news/news/empoli-vista-dai-bambini-inaugurata-in-piazza-don-minzoni-la-mappa-della-citta-122705",
-   "categoria": "scuola e diritti",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
