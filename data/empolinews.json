@@ -1,15 +1,22 @@
 {
  "stato": "ok",
  "messaggio": "108 titoli letti",
- "controllo": "2026-12-11T12:19:50+00:00",
+ "controllo": "2026-12-12T05:59:31+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-11T12:19:50+00:00",
+ "ultimo_ok": "2026-12-12T05:59:31+00:00",
  "voci": [
+  {
+   "id": 123037,
+   "titolo": "Montelupo Fiorentino, nuova area pedonale in viale Umberto I dal 21 dicembre",
+   "url": "https://www.empoli.news/news/montelupo-fiorentino-nuova-area-pedonale-in-viale-umberto-i-dal-21-dicembre-123037",
+   "categoria": "area pedonale",
+   "visto": "2026-12-12T05:59:31+00:00"
+  },
   {
    "id": 123032,
    "titolo": "Sequestro di persona ed estorsione: operazione dei Carabinieri anche a Empoli, quattro fermati",
@@ -561,13 +568,6 @@
    "titolo": "Use Rosa Scotti, le biancorosse tornano in campo dopo la lunga sosta e battono Salerno",
    "url": "https://www.empoli.news/news/use-rosa-scotti-le-biancorosse-tornano-in-campo-dopo-la-lunga-sosta-e-battono-salerno-122731",
    "categoria": "serie a2 femminile",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122721,
-   "titolo": "Empoli, il Premio Pozzale a Dario Ferrari, Paolo Fonzi e Niccolò Zancan",
-   "url": "https://www.empoli.news/news/empoli-il-premio-pozzale-a-dario-ferrari-paolo-fonzi-e-niccolo-zancan-122721",
-   "categoria": "premio pozzale",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
