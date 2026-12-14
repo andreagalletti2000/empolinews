@@ -1,15 +1,64 @@
 {
  "stato": "ok",
  "messaggio": "108 titoli letti",
- "controllo": "2026-12-14T01:11:45+00:00",
+ "controllo": "2026-12-14T15:35:52+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-14T01:11:45+00:00",
+ "ultimo_ok": "2026-12-14T15:35:52+00:00",
  "voci": [
+  {
+   "id": 123073,
+   "titolo": "Certaldo piange il piccolo Mattia D'Urso e la nonna Antonina Scannavino",
+   "url": "https://www.empoli.news/news/certaldo-piange-il-piccolo-mattia-durso-e-la-nonna-antonina-scannavino-123073",
+   "categoria": "il cordoglio",
+   "visto": "2026-12-14T15:35:52+00:00"
+  },
+  {
+   "id": 123070,
+   "titolo": "GEO: cos'è la Generative Engine Optimization e in cosa differisce dalla SEO",
+   "url": "https://www.empoli.news/news/geo-cose-la-generative-engine-optimization-e-in-cosa-differisce-dalla-seo-123070",
+   "categoria": "cybermarket",
+   "visto": "2026-12-14T15:35:52+00:00"
+  },
+  {
+   "id": 123068,
+   "titolo": "Qualità della vita 2026, Firenze risale di 16 posizioni. Prima in Italia per donne e bambini, ultima per sicurezza",
+   "url": "https://www.empoli.news/news/qualita-della-vita-2026-firenze-risale-di-16-posizioni-prima-in-italia-per-donne-e-bambini-ultima-per-sicurezza-123068",
+   "categoria": "la classifica",
+   "visto": "2026-12-14T15:35:52+00:00"
+  },
+  {
+   "id": 123062,
+   "titolo": "Use Computer Gross, prima sconfitta in casa: La Spezia passa nel finale",
+   "url": "https://www.empoli.news/news/use-computer-gross-prima-sconfitta-in-casa-la-spezia-passa-nel-finale-123062",
+   "categoria": "serie b interregionale",
+   "visto": "2026-12-14T15:35:52+00:00"
+  },
+  {
+   "id": 123060,
+   "titolo": "Empoli, beffa al 92': ad Avellino finisce 4-3 dopo una partita rocambolesca",
+   "url": "https://www.empoli.news/news/empoli-beffa-al-92-ad-avellino-finisce-4-3-dopo-una-partita-rocambolesca-123060",
+   "categoria": "serie b",
+   "visto": "2026-12-14T15:35:52+00:00"
+  },
+  {
+   "id": 123059,
+   "titolo": "L'Abc Solettificio Manetti supera Us Livorno 81-75 nell'ultimo match casalingo del 2026",
+   "url": "https://www.empoli.news/news/labc-solettificio-manetti-supera-us-livorno-81-75-nellultimo-match-casalingo-del-2026-123059",
+   "categoria": "serie c maschile",
+   "visto": "2026-12-14T15:35:52+00:00"
+  },
+  {
+   "id": 123057,
+   "titolo": "Tragedia per una famiglia di Certaldo: nonna e nipotino muoiono nello scontro tra auto e camper",
+   "url": "https://www.empoli.news/news/tragedia-per-una-famiglia-di-certaldo-nonna-e-nipotino-muoiono-nello-scontro-tra-auto-e-camper-123057",
+   "categoria": "incidente mortale",
+   "visto": "2026-12-14T15:35:52+00:00"
+  },
   {
    "id": 123054,
    "titolo": "Empoli, scontro tra due auto sulla SR 429: interviene l’elisoccorso Pegaso",
@@ -519,55 +568,6 @@
    "titolo": "Montespertoli festeggia Sant'Andrea, ''L'Uccellino'' di Andrea Nicita entra in municipio",
    "url": "https://www.empoli.news/news/montespertoli-festeggia-santandrea-luccellino-di-andrea-nicita-entra-in-municipio-122775",
    "categoria": "festa patronale",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122772,
-   "titolo": "Violenza sulle donne in Toscana, in un anno 3.853 nuovi percorsi nei centri antiviolenza",
-   "url": "https://www.empoli.news/news/violenza-sulle-donne-in-toscana-in-un-anno-3853-nuovi-percorsi-nei-centri-antiviolenza-122772",
-   "categoria": "25 novembre",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122771,
-   "titolo": "Empoli, a Benevento finisce 5-0. Gli azzurri restano ultimi",
-   "url": "https://www.empoli.news/news/empoli-a-benevento-finisce-5-0-gli-azzurri-restano-ultimi-122771",
-   "categoria": "serie b",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122761,
-   "titolo": "Empoli, Aquatempra vince il Trofeo Azzurrissimo con 53 medaglie",
-   "url": "https://www.empoli.news/news/empoli-aquatempra-vince-il-trofeo-azzurrissimo-con-53-medaglie-122761",
-   "categoria": "nuoto giovanile",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122759,
-   "titolo": "Certaldo, tre presepi per celebrare il Natale tra tradizione, storia e spettacolo",
-   "url": "https://www.empoli.news/news/certaldo-tre-presepi-per-celebrare-il-natale-tra-tradizione-storia-e-spettacolo-122759",
-   "categoria": "presepi",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122747,
-   "titolo": "Empoli, letture e teatro al San Giuseppe contro la violenza sulle donne",
-   "url": "https://www.empoli.news/news/empoli-letture-e-teatro-al-san-giuseppe-contro-la-violenza-sulle-donne-122747",
-   "categoria": "25 novembre",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122745,
-   "titolo": "Addio a Francesca Pinochi, giornalista e assessora. Aveva 54 anni",
-   "url": "https://www.empoli.news/news/addio-a-francesca-pinochi-giornalista-e-assessora-aveva-54-anni-122745",
-   "categoria": "il lutto",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122744,
-   "titolo": "Interruzione idrica programmata nel comune di Certaldo",
-   "url": "https://www.empoli.news/news/interruzione-idrica-programmata-nel-comune-di-certaldo-122744",
-   "categoria": "mancanza acqua",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
