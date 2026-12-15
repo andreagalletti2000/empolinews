@@ -1,15 +1,57 @@
 {
  "stato": "ok",
  "messaggio": "108 titoli letti",
- "controllo": "2026-12-14T15:35:52+00:00",
+ "controllo": "2026-12-15T12:12:56+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-14T15:35:52+00:00",
+ "ultimo_ok": "2026-12-15T12:12:56+00:00",
  "voci": [
+  {
+   "id": 123095,
+   "titolo": "Finocchiaro, Fo, Rohrwacher: tre testimonial d'eccezione per difendere la maternità di Campostaggia",
+   "url": "https://www.empoli.news/news/finocchiaro-fo-rohrwacher-tre-testimonial-deccezione-per-difendere-la-maternita-di-campostaggia-123095",
+   "categoria": "punto nascita",
+   "visto": "2026-12-15T12:12:56+00:00"
+  },
+  {
+   "id": 123094,
+   "titolo": "Sordità, al Meyer di Firenze il primo intervento al mondo su un adolescente con un impianto acustico invisibile",
+   "url": "https://www.empoli.news/news/sordita-al-meyer-di-firenze-il-primo-intervento-al-mondo-su-un-adolescente-con-un-impianto-acustico-invisibile-123094",
+   "categoria": "sanità toscana",
+   "visto": "2026-12-15T12:12:56+00:00"
+  },
+  {
+   "id": 123089,
+   "titolo": "Vitrum, indagine artistica sulla storia della fabbrica empolese: due sedi per la mostra di Angelo Barone",
+   "url": "https://www.empoli.news/news/vitrum-indagine-artistica-sulla-storia-della-fabbrica-empolese-due-sedi-per-la-mostra-di-angelo-barone-123089",
+   "categoria": "mostra",
+   "visto": "2026-12-15T12:12:56+00:00"
+  },
+  {
+   "id": 123085,
+   "titolo": "Certaldo, anziano aggredito dopo una richiesta di denaro: interviene il sindaco",
+   "url": "https://www.empoli.news/news/certaldo-anziano-aggredito-dopo-una-richiesta-di-denaro-interviene-il-sindaco-123085",
+   "categoria": "sicurezza",
+   "visto": "2026-12-15T12:12:56+00:00"
+  },
+  {
+   "id": 123079,
+   "titolo": "Empoli, dopo il successo al concorso internazionale i giovani musicisti tornano sul palco per ''Note di Natale''",
+   "url": "https://www.empoli.news/news/empoli-dopo-il-successo-al-concorso-internazionale-i-giovani-musicisti-tornano-sul-palco-per-note-di-natale-123079",
+   "categoria": "tradizione musicale",
+   "visto": "2026-12-15T12:12:56+00:00"
+  },
+  {
+   "id": 123078,
+   "titolo": "Empoli, nuovo gattile a Marcignana grazie a un’eredità. Nel 2027 al via i lavori",
+   "url": "https://www.empoli.news/news/empoli-nuovo-gattile-a-marcignana-grazie-a-uneredita-nel-2027-al-via-i-lavori-123078",
+   "categoria": "tutela degli animali",
+   "visto": "2026-12-15T12:12:56+00:00"
+  },
   {
    "id": 123073,
    "titolo": "Certaldo piange il piccolo Mattia D'Urso e la nonna Antonina Scannavino",
@@ -526,48 +568,6 @@
    "titolo": "Empoli, a Giovanni Veronesi il primo Premio Cinematografico ''Città di Empoli''",
    "url": "https://www.empoli.news/news/empoli-a-giovanni-veronesi-il-primo-premio-cinematografico-citta-di-empoli-122801",
    "categoria": "cinema e cultura",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122800,
-   "titolo": "Femminicidio a Ponte Buggianese, uccisa una ragazza di 23 anni: il compagno si getta dallo stesso viadotto del caso Lorena Isceri",
-   "url": "https://www.empoli.news/news/femminicidio-a-ponte-buggianese-uccisa-una-ragazza-di-23-anni-il-compagno-si-getta-dallo-stesso-viadotto-del-caso-lorena-isceri-122800",
-   "categoria": "femminicidio",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122799,
-   "titolo": "Empoli-Hellas Verona allo stadio 'Carlo Castellani': come cambia la viabilità",
-   "url": "https://www.empoli.news/news/empoli-hellas-verona-allo-stadio-carlo-castellani-come-cambia-la-viabilita-122799",
-   "categoria": "castellani",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122788,
-   "titolo": "Cerreto Guidi, rifiuti abbandonati lungo le strade: proseguono i controlli",
-   "url": "https://www.empoli.news/news/cerreto-guidi-rifiuti-abbandonati-lungo-le-strade-proseguono-i-controlli-122788",
-   "categoria": "ambiente e territorio",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122782,
-   "titolo": "Empoli contro la violenza sulle donne: due nuove panchine rosse e studenti in piazza",
-   "url": "https://www.empoli.news/news/empoli-contro-la-violenza-sulle-donne-due-nuove-panchine-rosse-e-studenti-in-piazza-122782",
-   "categoria": "25 novembre",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122776,
-   "titolo": "Castelfiorentino, gli studenti dell'Enriques in campo contro la violenza sulle donne",
-   "url": "https://www.empoli.news/news/castelfiorentino-gli-studenti-dellenriques-in-campo-contro-la-violenza-sulle-donne-122776",
-   "categoria": "25 novembre",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122775,
-   "titolo": "Montespertoli festeggia Sant'Andrea, ''L'Uccellino'' di Andrea Nicita entra in municipio",
-   "url": "https://www.empoli.news/news/montespertoli-festeggia-santandrea-luccellino-di-andrea-nicita-entra-in-municipio-122775",
-   "categoria": "festa patronale",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
