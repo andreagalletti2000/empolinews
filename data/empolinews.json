@@ -1,15 +1,50 @@
 {
  "stato": "ok",
  "messaggio": "108 titoli letti",
- "controllo": "2026-12-16T05:55:25+00:00",
+ "controllo": "2026-12-16T16:25:56+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-16T05:55:25+00:00",
+ "ultimo_ok": "2026-12-16T16:25:56+00:00",
  "voci": [
+  {
+   "id": 123116,
+   "titolo": "Empoli, dal bilancio 2027 alla tariffa dei rifiuti. In Consiglio anche il futuro dell'ex cinema La Perla e il nuovo data center",
+   "url": "https://www.empoli.news/news/empoli-dal-bilancio-2027-alla-tariffa-dei-rifiuti-in-consiglio-anche-il-futuro-dellex-cinema-la-perla-e-il-nuovo-data-center-123116",
+   "categoria": "consiglio comunale",
+   "visto": "2026-12-16T16:25:56+00:00"
+  },
+  {
+   "id": 123115,
+   "titolo": "Montespertoli, 160mila euro in più all'anno per l'impianto dei rifiuti",
+   "url": "https://www.empoli.news/news/montespertoli-160mila-euro-in-piu-allanno-per-limpianto-dei-rifiuti-123115",
+   "categoria": "gestione rifiuti",
+   "visto": "2026-12-16T16:25:56+00:00"
+  },
+  {
+   "id": 123114,
+   "titolo": "Fucecchio, giovani volontari in 15 associazioni del territorio con ''Strade di volontà''",
+   "url": "https://www.empoli.news/news/fucecchio-giovani-volontari-in-15-associazioni-del-territorio-con-strade-di-volonta-123114",
+   "categoria": "volontariato",
+   "visto": "2026-12-16T16:25:56+00:00"
+  },
+  {
+   "id": 123113,
+   "titolo": "Canottieri Limite, Zeno Rizzo è campione italiano Under 17 di Indoor Rowing",
+   "url": "https://www.empoli.news/news/canottieri-limite-zeno-rizzo-e-campione-italiano-under-17-di-indoor-rowing-123113",
+   "categoria": "canottaggio",
+   "visto": "2026-12-16T16:25:56+00:00"
+  },
+  {
+   "id": 123112,
+   "titolo": "Piscine di Empoli e Fucecchio-Santa Croce, da gennaio arrivano le docce a pagamento",
+   "url": "https://www.empoli.news/news/piscine-di-empoli-e-fucecchio-santa-croce-da-gennaio-arrivano-le-docce-a-pagamento-123112",
+   "categoria": "risparmio idrico",
+   "visto": "2026-12-16T16:25:56+00:00"
+  },
   {
    "id": 123103,
    "titolo": "Empoli, la Polizia porta i regali di Natale ai bambini ricoverati al San Giuseppe",
@@ -533,41 +568,6 @@
    "titolo": "Use Rosa Scotti, a Matelica arriva la prima sconfitta stagionale",
    "url": "https://www.empoli.news/news/use-rosa-scotti-a-matelica-arriva-la-prima-sconfitta-stagionale-122830",
    "categoria": "serie a2 femminile",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122829,
-   "titolo": "Empoli-Hellas Verona 2-2: azzurri raggiunti nel finale",
-   "url": "https://www.empoli.news/news/empoli-hellas-verona-2-2-azzurri-raggiunti-nel-finale-122829",
-   "categoria": "serie b",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122821,
-   "titolo": "Avvocati di Empoli e della Valdelsa, oltre 300 ospiti alla Cena di Gala",
-   "url": "https://www.empoli.news/news/avvocati-di-empoli-e-della-valdelsa-oltre-300-ospiti-alla-cena-di-gala-122821",
-   "categoria": "cena di gala",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122819,
-   "titolo": "Empoli, nasce il percorso per un Patto per la Cultura: pubblico e privato insieme per il futuro della città",
-   "url": "https://www.empoli.news/news/empoli-nasce-il-percorso-per-un-patto-per-la-cultura-pubblico-e-privato-insieme-per-il-futuro-della-citta-122819",
-   "categoria": "politiche culturali",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122818,
-   "titolo": "San Miniato, ampliamento del parcheggio del Cencione: approvato il progetto da 3,5 milioni di euro",
-   "url": "https://www.empoli.news/news/san-miniato-ampliamento-del-parcheggio-del-cencione-approvato-il-progetto-da-35-milioni-di-euro-122818",
-   "categoria": "lavori pubblici",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122809,
-   "titolo": "Empoli, i Concerti di Sant'Andrea si chiudono con un omaggio a San Francesco",
-   "url": "https://www.empoli.news/news/empoli-i-concerti-di-santandrea-si-chiudono-con-un-omaggio-a-san-francesco-122809",
-   "categoria": "cultura e musica",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
