@@ -1,15 +1,22 @@
 {
  "stato": "ok",
  "messaggio": "108 titoli letti",
- "controllo": "2026-12-16T16:25:56+00:00",
+ "controllo": "2026-12-16T23:09:59+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-16T16:25:56+00:00",
+ "ultimo_ok": "2026-12-16T23:09:59+00:00",
  "voci": [
+  {
+   "id": 123122,
+   "titolo": "Castelfiorentino, 420mila euro per il restauro della chiesa di Santa Chiara. Si avvicina la riapertura",
+   "url": "https://www.empoli.news/news/castelfiorentino-420mila-euro-per-il-restauro-della-chiesa-di-santa-chiara-si-avvicina-la-riapertura-123122",
+   "categoria": "patrimonio storico",
+   "visto": "2026-12-16T23:09:59+00:00"
+  },
   {
    "id": 123116,
    "titolo": "Empoli, dal bilancio 2027 alla tariffa dei rifiuti. In Consiglio anche il futuro dell'ex cinema La Perla e il nuovo data center",
@@ -561,13 +568,6 @@
    "titolo": "Il Gialloblu Castelfiorentino supera Terranuova 52-43 e prosegue la corsa",
    "url": "https://www.empoli.news/news/il-gialloblu-castelfiorentino-supera-terranuova-52-43-e-prosegue-la-corsa-122831",
    "categoria": "serie c femminile",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122830,
-   "titolo": "Use Rosa Scotti, a Matelica arriva la prima sconfitta stagionale",
-   "url": "https://www.empoli.news/news/use-rosa-scotti-a-matelica-arriva-la-prima-sconfitta-stagionale-122830",
-   "categoria": "serie a2 femminile",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
