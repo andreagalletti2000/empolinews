@@ -1,15 +1,29 @@
 {
  "stato": "ok",
  "messaggio": "108 titoli letti",
- "controllo": "2026-12-15T12:12:56+00:00",
+ "controllo": "2026-12-16T05:55:25+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-15T12:12:56+00:00",
+ "ultimo_ok": "2026-12-16T05:55:25+00:00",
  "voci": [
+  {
+   "id": 123103,
+   "titolo": "Empoli, la Polizia porta i regali di Natale ai bambini ricoverati al San Giuseppe",
+   "url": "https://www.empoli.news/news/empoli-la-polizia-porta-i-regali-di-natale-ai-bambini-ricoverati-al-san-giuseppe-123103",
+   "categoria": "natale solidale",
+   "visto": "2026-12-16T05:55:25+00:00"
+  },
+  {
+   "id": 123101,
+   "titolo": "Empoli, cinque concerti tra Natale e Capodanno con Il Contrappunto",
+   "url": "https://www.empoli.news/news/empoli-cinque-concerti-tra-natale-e-capodanno-con-il-contrappunto-123101",
+   "categoria": "natale in musica",
+   "visto": "2026-12-16T05:55:25+00:00"
+  },
   {
    "id": 123095,
    "titolo": "Finocchiaro, Fo, Rohrwacher: tre testimonial d'eccezione per difendere la maternità di Campostaggia",
@@ -554,20 +568,6 @@
    "titolo": "Empoli, i Concerti di Sant'Andrea si chiudono con un omaggio a San Francesco",
    "url": "https://www.empoli.news/news/empoli-i-concerti-di-santandrea-si-chiudono-con-un-omaggio-a-san-francesco-122809",
    "categoria": "cultura e musica",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122808,
-   "titolo": "Empoli, la RSA Vincenzo Chiarugi premiata a Roma con il Bollino RosaArgento",
-   "url": "https://www.empoli.news/news/empoli-la-rsa-vincenzo-chiarugi-premiata-a-roma-con-il-bollino-rosaargento-122808",
-   "categoria": "il premio",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122801,
-   "titolo": "Empoli, a Giovanni Veronesi il primo Premio Cinematografico ''Città di Empoli''",
-   "url": "https://www.empoli.news/news/empoli-a-giovanni-veronesi-il-primo-premio-cinematografico-citta-di-empoli-122801",
-   "categoria": "cinema e cultura",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
