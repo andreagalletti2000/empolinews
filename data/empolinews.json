@@ -1,15 +1,29 @@
 {
  "stato": "ok",
  "messaggio": "108 titoli letti",
- "controllo": "2026-12-17T16:09:31+00:00",
+ "controllo": "2026-12-17T20:32:59+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-17T16:09:31+00:00",
+ "ultimo_ok": "2026-12-17T20:32:59+00:00",
  "voci": [
+  {
+   "id": 123147,
+   "titolo": "Empoli-Sampdoria, strade chiuse e divieti di sosta nella zona dello stadio Castellani",
+   "url": "https://www.empoli.news/news/empoli-sampdoria-strade-chiuse-e-divieti-di-sosta-nella-zona-dello-stadio-castellani-123147",
+   "categoria": "modifiche alla viabilità",
+   "visto": "2026-12-17T20:32:59+00:00"
+  },
+  {
+   "id": 123146,
+   "titolo": "Empoli, 185mila euro per rifare il marciapiede di piazza della Vittoria",
+   "url": "https://www.empoli.news/news/empoli-185mila-euro-per-rifare-il-marciapiede-di-piazza-della-vittoria-123146",
+   "categoria": "lavori pubblici",
+   "visto": "2026-12-17T20:32:59+00:00"
+  },
   {
    "id": 123134,
    "titolo": "Montelupo Fiorentino, via ai lavori per eliminare uno scarico fognario nel Rio Grande",
@@ -554,20 +568,6 @@
    "titolo": "Empoli, Sant'Andrea d'Oro 2026: premiati sei protagonisti dell'imprenditoria locale",
    "url": "https://www.empoli.news/news/empoli-santandrea-doro-2026-premiati-sei-protagonisti-dellimprenditoria-locale-122863",
    "categoria": "onorificenze",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122853,
-   "titolo": "San Miniato, incendio al nido d'infanzia di Roffia: struttura chiusa",
-   "url": "https://www.empoli.news/news/san-miniato-incendio-al-nido-dinfanzia-di-roffia-struttura-chiusa-122853",
-   "categoria": "incendio",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122850,
-   "titolo": "Empoli, il Centro Busoni presenta la stagione concertistica 2027: nove appuntamenti con la grande musica",
-   "url": "https://www.empoli.news/news/empoli-il-centro-busoni-presenta-la-stagione-concertistica-2027-nove-appuntamenti-con-la-grande-musica-122850",
-   "categoria": "cultura e musica",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
