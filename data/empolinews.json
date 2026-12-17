@@ -1,15 +1,57 @@
 {
  "stato": "ok",
  "messaggio": "108 titoli letti",
- "controllo": "2026-12-17T09:46:37+00:00",
+ "controllo": "2026-12-17T16:09:31+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-17T09:46:37+00:00",
+ "ultimo_ok": "2026-12-17T16:09:31+00:00",
  "voci": [
+  {
+   "id": 123134,
+   "titolo": "Montelupo Fiorentino, via ai lavori per eliminare uno scarico fognario nel Rio Grande",
+   "url": "https://www.empoli.news/news/montelupo-fiorentino-via-ai-lavori-per-eliminare-uno-scarico-fognario-nel-rio-grande-123134",
+   "categoria": "ambiente e infrastrutture",
+   "visto": "2026-12-17T16:09:31+00:00"
+  },
+  {
+   "id": 123133,
+   "titolo": "Castelfiorentino, tre giorni di festa tra Babbi Natale in bici e a cavallo, spettacoli e mercatini",
+   "url": "https://www.empoli.news/news/castelfiorentino-tre-giorni-di-festa-tra-babbi-natale-in-bici-e-a-cavallo-spettacoli-e-mercatini-123133",
+   "categoria": "natale castellano 2026",
+   "visto": "2026-12-17T16:09:31+00:00"
+  },
+  {
+   "id": 123132,
+   "titolo": "Certaldo, torna la Fiera del Boccaccio per gli ultimi acquisti di Natale",
+   "url": "https://www.empoli.news/news/certaldo-torna-la-fiera-del-boccaccio-per-gli-ultimi-acquisti-di-natale-123132",
+   "categoria": "fiera del boccaccio",
+   "visto": "2026-12-17T16:09:31+00:00"
+  },
+  {
+   "id": 123131,
+   "titolo": "Empoli, prende forma la prima Consulta dello Sport. Ecco chi ne farà parte",
+   "url": "https://www.empoli.news/news/empoli-prende-forma-la-prima-consulta-dello-sport-ecco-chi-ne-fara-parte-123131",
+   "categoria": "sport e istituzioni",
+   "visto": "2026-12-17T16:09:31+00:00"
+  },
+  {
+   "id": 123130,
+   "titolo": "Montespertoli, nuovi marciapiedi a Fornacette e Montagnana per 350mila euro",
+   "url": "https://www.empoli.news/news/montespertoli-nuovi-marciapiedi-a-fornacette-e-montagnana-per-350mila-euro-123130",
+   "categoria": "lavori pubblici",
+   "visto": "2026-12-17T16:09:31+00:00"
+  },
+  {
+   "id": 123129,
+   "titolo": "Empoli, raccolta differenziata al mercato all'81% con il progetto Ecomercato",
+   "url": "https://www.empoli.news/news/empoli-raccolta-differenziata-al-mercato-all81-con-il-progetto-ecomercato-123129",
+   "categoria": "plures alia",
+   "visto": "2026-12-17T16:09:31+00:00"
+  },
   {
    "id": 123122,
    "titolo": "Castelfiorentino, 420mila euro per il restauro della chiesa di Santa Chiara. Si avvicina la riapertura",
@@ -526,48 +568,6 @@
    "titolo": "Empoli, il Centro Busoni presenta la stagione concertistica 2027: nove appuntamenti con la grande musica",
    "url": "https://www.empoli.news/news/empoli-il-centro-busoni-presenta-la-stagione-concertistica-2027-nove-appuntamenti-con-la-grande-musica-122850",
    "categoria": "cultura e musica",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122845,
-   "titolo": "Empoli, emergenza freddo: nuovi locali con il Rifugio San Giovanni Battista",
-   "url": "https://www.empoli.news/news/empoli-emergenza-freddo-nuovi-locali-con-il-rifugio-san-giovanni-battista-122845",
-   "categoria": "rifugio San Giovanni Battista",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122842,
-   "titolo": "Natale a Montespertoli: si parte il 30 novembre, giorno di Sant'Andrea",
-   "url": "https://www.empoli.news/news/natale-a-montespertoli-si-parte-il-30-novembre-giorno-di-santandrea-122842",
-   "categoria": "natale 2026",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122841,
-   "titolo": "Certaldo, la mountain bike scende dal Castello: arriva la Tuscany Urban Cup",
-   "url": "https://www.empoli.news/news/certaldo-la-mountain-bike-scende-dal-castello-arriva-la-tuscany-urban-cup-122841",
-   "categoria": "Tuscany Urban Cup",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122840,
-   "titolo": "Poggibonsi, Campostaggia: avviato il percorso di chiusura del punto nascita",
-   "url": "https://www.empoli.news/news/poggibonsi-campostaggia-avviato-il-percorso-di-chiusura-del-punto-nascita-122840",
-   "categoria": "punto nascita",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122839,
-   "titolo": "Saldi invernali 2027 in Toscana: ecco quando iniziano e quanto durano",
-   "url": "https://www.empoli.news/news/saldi-invernali-2027-in-toscana-ecco-quando-iniziano-e-quanto-durano-122839",
-   "categoria": "saldi",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122831,
-   "titolo": "Il Gialloblu Castelfiorentino supera Terranuova 52-43 e prosegue la corsa",
-   "url": "https://www.empoli.news/news/il-gialloblu-castelfiorentino-supera-terranuova-52-43-e-prosegue-la-corsa-122831",
-   "categoria": "serie c femminile",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
