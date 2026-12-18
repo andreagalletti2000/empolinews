@@ -1,15 +1,43 @@
 {
  "stato": "ok",
- "messaggio": "108 titoli letti",
- "controllo": "2026-12-18T09:02:30+00:00",
+ "messaggio": "109 titoli letti",
+ "controllo": "2026-12-18T15:43:48+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-18T09:02:30+00:00",
+ "ultimo_ok": "2026-12-18T15:43:48+00:00",
  "voci": [
+  {
+   "id": 123161,
+   "titolo": "Empoli, cede il controsoffitto alla primaria Colombo di Ponzano: coinvolti due adulti e un bambino",
+   "url": "https://www.empoli.news/news/empoli-cede-il-controsoffitto-alla-primaria-colombo-di-ponzano-coinvolti-due-adulti-e-un-bambino-123161",
+   "categoria": "scuola colombo",
+   "visto": "2026-12-18T15:43:48+00:00"
+  },
+  {
+   "id": 123160,
+   "titolo": "Empoli, nuova sede della Polizia Locale vicino alla stazione, si avvicina l'apertura del cantiere",
+   "url": "https://www.empoli.news/news/empoli-nuova-sede-della-polizia-locale-vicino-alla-stazione-si-avvicina-lapertura-del-cantiere-123160",
+   "categoria": "polizia locale",
+   "visto": "2026-12-18T15:43:48+00:00"
+  },
+  {
+   "id": 123159,
+   "titolo": "Empoli, 30 anni di Lei e Lui Acconciature, il salone di Simona nel cuore di Ponzano",
+   "url": "https://www.empoli.news/news/empoli-30-anni-di-lei-e-lui-acconciature-il-salone-di-simona-nel-cuore-di-ponzano-123159",
+   "categoria": "esercizi di vicinato",
+   "visto": "2026-12-18T15:43:48+00:00"
+  },
+  {
+   "id": 123157,
+   "titolo": "Montespertoli, il ponte sul Virginio sarà rifatto: prevista la chiusura della Certaldese",
+   "url": "https://www.empoli.news/news/montespertoli-il-ponte-sul-virginio-sara-rifatto-prevista-la-chiusura-della-certaldese-123157",
+   "categoria": "viabilità",
+   "visto": "2026-12-18T15:43:48+00:00"
+  },
   {
    "id": 123147,
    "titolo": "Empoli-Sampdoria, strade chiuse e divieti di sosta nella zona dello stadio Castellani",
@@ -540,34 +568,6 @@
    "titolo": "Capraia e Limite, sorpreso a forzare la cassa del Löwengrube: arrestato",
    "url": "https://www.empoli.news/news/capraia-e-limite-sorpreso-a-forzare-la-cassa-del-lowengrube-arrestato-122873",
    "categoria": "tentativo di furto",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122867,
-   "titolo": "Natale a Certaldo, la magia del Decameron: un dicembre ricco di appuntamenti tra gusto, musica, spettacoli e tradizioni",
-   "url": "https://www.empoli.news/news/natale-a-certaldo-la-magia-del-decameron-un-dicembre-ricco-di-appuntamenti-tra-gusto-musica-spettacoli-e-tradizioni-122867",
-   "categoria": "natale 2026",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122865,
-   "titolo": "Empoli, la cerimonia del 'Sant'Andrea d’Oro' incanta il grande pubblico. L'impresa empolese tra emozioni e traguardi",
-   "url": "https://www.empoli.news/news/empoli-la-cerimonia-del-santandrea-doro-incanta-il-grande-pubblico-limpresa-empolese-tra-emozioni-e-traguardi-122865",
-   "categoria": "Sant'Andrea d’Oro",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122864,
-   "titolo": "Empoli, una sala stampa intitolata a Francesca Pinochi: l'annuncio del sindaco",
-   "url": "https://www.empoli.news/news/empoli-una-sala-stampa-intitolata-a-francesca-pinochi-lannuncio-del-sindaco-122864",
-   "categoria": "il ricordo",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122863,
-   "titolo": "Empoli, Sant'Andrea d'Oro 2026: premiati sei protagonisti dell'imprenditoria locale",
-   "url": "https://www.empoli.news/news/empoli-santandrea-doro-2026-premiati-sei-protagonisti-dellimprenditoria-locale-122863",
-   "categoria": "onorificenze",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
