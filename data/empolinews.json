@@ -1,15 +1,22 @@
 {
  "stato": "ok",
  "messaggio": "109 titoli letti",
- "controllo": "2026-12-19T08:33:29+00:00",
+ "controllo": "2026-12-19T14:37:30+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-19T08:33:29+00:00",
+ "ultimo_ok": "2026-12-19T14:37:30+00:00",
  "voci": [
+  {
+   "id": 123169,
+   "titolo": "Empoli, sotto sequestro la scuola di Ponzano dopo il cedimento del controsoffitto",
+   "url": "https://www.empoli.news/news/empoli-sotto-sequestro-la-scuola-di-ponzano-dopo-il-cedimento-del-controsoffitto-123169",
+   "categoria": "scuola cristoforo colombo",
+   "visto": "2026-12-19T14:37:30+00:00"
+  },
   {
    "id": 123168,
    "titolo": "Maltempo in Toscana, prorogata l'allerta gialla fino a sabato 19 dicembre",
@@ -561,13 +568,6 @@
    "titolo": "AI in azienda: il valore dei dati che non stai usando",
    "url": "https://www.empoli.news/news/ai-in-azienda-il-valore-dei-dati-che-non-stai-usando-122879",
    "categoria": "cybermarket",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122878,
-   "titolo": "Castelfiorentino, arrestato per la presunta violazione del divieto di avvicinamento",
-   "url": "https://www.empoli.news/news/castelfiorentino-arrestato-per-la-presunta-violazione-del-divieto-di-avvicinamento-122878",
-   "categoria": "arresto",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
