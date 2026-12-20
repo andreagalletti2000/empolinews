@@ -1,15 +1,36 @@
 {
  "stato": "ok",
  "messaggio": "109 titoli letti",
- "controllo": "2026-12-20T05:00:06+00:00",
+ "controllo": "2026-12-20T10:36:24+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-20T05:00:06+00:00",
+ "ultimo_ok": "2026-12-20T10:36:24+00:00",
  "voci": [
+  {
+   "id": 123174,
+   "titolo": "L'Use Rosa Scotti cade contro Alcamo, arriva la prima sconfitta in casa",
+   "url": "https://www.empoli.news/news/luse-rosa-scotti-cade-contro-alcamo-arriva-la-prima-sconfitta-in-casa-123174",
+   "categoria": "serie a2 femminile",
+   "visto": "2026-12-20T10:36:24+00:00"
+  },
+  {
+   "id": 123173,
+   "titolo": "L'Abc Solettificio Manetti supera il Don Bosco 58-81 e saluta il 2026 con la tredicesima vittoria consecutiva",
+   "url": "https://www.empoli.news/news/labc-solettificio-manetti-supera-il-don-bosco-58-81-e-saluta-il-2026-con-la-tredicesima-vittoria-consecutiva-123173",
+   "categoria": "serie c maschile",
+   "visto": "2026-12-20T10:36:24+00:00"
+  },
+  {
+   "id": 123172,
+   "titolo": "Empoli-Sampdoria 2-0, gli azzurri tornano a vincere dopo 105 giorni",
+   "url": "https://www.empoli.news/news/empoli-sampdoria-2-0-gli-azzurri-tornano-a-vincere-dopo-105-giorni-123172",
+   "categoria": "serie b",
+   "visto": "2026-12-20T10:36:24+00:00"
+  },
   {
    "id": 123169,
    "titolo": "Empoli, sotto sequestro la scuola di Ponzano dopo il cedimento del controsoffitto",
@@ -547,27 +568,6 @@
    "titolo": "Fucecchio, l'arte delle Infiorate diventa Patrimonio dell'Umanità UNESCO",
    "url": "https://www.empoli.news/news/fucecchio-larte-delle-infiorate-diventa-patrimonio-dellumanita-unesco-122890",
    "categoria": "patrimonio unesco",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122884,
-   "titolo": "Cerreto Guidi, torna la Via dei Presepi: il borgo mediceo diventa un museo a cielo aperto",
-   "url": "https://www.empoli.news/news/cerreto-guidi-torna-la-via-dei-presepi-il-borgo-mediceo-diventa-un-museo-a-cielo-aperto-122884",
-   "categoria": "natale 2026",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122882,
-   "titolo": "Empoli e Vinci premiano Giampaolo Bastianoni, campione del mondo di hockey inline a soli 16 anni",
-   "url": "https://www.empoli.news/news/empoli-e-vinci-premiano-giampaolo-bastianoni-campione-del-mondo-di-hockey-inline-a-soli-16-anni-122882",
-   "categoria": "successi sportivi",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122879,
-   "titolo": "AI in azienda: il valore dei dati che non stai usando",
-   "url": "https://www.empoli.news/news/ai-in-azienda-il-valore-dei-dati-che-non-stai-usando-122879",
-   "categoria": "cybermarket",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
