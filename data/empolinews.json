@@ -1,15 +1,57 @@
 {
  "stato": "ok",
  "messaggio": "109 titoli letti",
- "controllo": "2026-12-21T07:52:21+00:00",
+ "controllo": "2026-12-21T17:21:46+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-21T07:52:21+00:00",
+ "ultimo_ok": "2026-12-21T17:21:46+00:00",
  "voci": [
+  {
+   "id": 123203,
+   "titolo": "Fucecchio, nuova variante alla via Pistoiese per allontanare i mezzi pesanti dai centri abitati",
+   "url": "https://www.empoli.news/news/fucecchio-nuova-variante-alla-via-pistoiese-per-allontanare-i-mezzi-pesanti-dai-centri-abitati-123203",
+   "categoria": "viabilità e infrastrutture",
+   "visto": "2026-12-21T17:21:46+00:00"
+  },
+  {
+   "id": 123202,
+   "titolo": "Dalla Cina a Empoli, delegazione di Xuzhou in visita in città. Un dono speciale per il sindaco",
+   "url": "https://www.empoli.news/news/dalla-cina-a-empoli-delegazione-di-xuzhou-in-visita-in-citta-un-dono-speciale-per-il-sindaco-123202",
+   "categoria": "delegazione cinese",
+   "visto": "2026-12-21T17:21:46+00:00"
+  },
+  {
+   "id": 123192,
+   "titolo": "IBAN o numero di documento in una foto? Non ricopiarlo",
+   "url": "https://www.empoli.news/news/iban-o-numero-di-documento-in-una-foto-non-ricopiarlo-123192",
+   "categoria": "cybermarket",
+   "visto": "2026-12-21T17:21:46+00:00"
+  },
+  {
+   "id": 123190,
+   "titolo": "'Festa di Capodanno' in piazza a Empoli, ecco le modifiche temporanee alla viabilità in centro",
+   "url": "https://www.empoli.news/news/festa-di-capodanno-in-piazza-a-empoli-ecco-le-modifiche-temporanee-alla-viabilita-in-centro-123190",
+   "categoria": "capodanno",
+   "visto": "2026-12-21T17:21:46+00:00"
+  },
+  {
+   "id": 123188,
+   "titolo": "L'Use Computer Gross espugna Prato e chiude il 2026 in bellezza",
+   "url": "https://www.empoli.news/news/luse-computer-gross-espugna-prato-e-chiude-il-2026-in-bellezza-123188",
+   "categoria": "serie b interregionale",
+   "visto": "2026-12-21T17:21:46+00:00"
+  },
+  {
+   "id": 123185,
+   "titolo": "Immediato riscatto per il Gialloblu Castelfiorentino che espugna 53-65 il parquet di Montecatini",
+   "url": "https://www.empoli.news/news/immediato-riscatto-per-il-gialloblu-castelfiorentino-che-espugna-53-65-il-parquet-di-montecatini-123185",
+   "categoria": "serie c femminile",
+   "visto": "2026-12-21T17:21:46+00:00"
+  },
   {
    "id": 123174,
    "titolo": "L'Use Rosa Scotti cade contro Alcamo, arriva la prima sconfitta in casa",
@@ -526,48 +568,6 @@
    "titolo": "Empoli, Alessio Bianucci sindaco per un giorno: dalla fascia tricolore alle richieste dei cittadini",
    "url": "https://www.empoli.news/news/empoli-alessio-bianucci-sindaco-per-un-giorno-dalla-fascia-tricolore-alle-richieste-dei-cittadini-122907",
    "categoria": "cittadinanza attiva",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122906,
-   "titolo": "Risparmio gestito in Italia: numeri, abitudini e tendenze del settore",
-   "url": "https://www.empoli.news/news/risparmio-gestito-in-italia-numeri-abitudini-e-tendenze-del-settore-122906",
-   "categoria": "fondi comuni",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122902,
-   "titolo": "La Misericordia di Empoli celebra l'8 dicembre con un presepe a grandezza naturale",
-   "url": "https://www.empoli.news/news/la-misericordia-di-empoli-celebra-l8-dicembre-con-un-presepe-a-grandezza-naturale-122902",
-   "categoria": "festa dell'immacolata",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122900,
-   "titolo": "Empoli e Capraia e Limite portano in Vaticano un presepe in cristallo soffiato",
-   "url": "https://www.empoli.news/news/empoli-e-capraia-e-limite-portano-in-vaticano-un-presepe-in-cristallo-soffiato-122900",
-   "categoria": "tradizioni natalizie",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122895,
-   "titolo": "Programma esiti, Giani e Monni: ''Sanità toscana solida. Difendiamo la sanità pubblica''",
-   "url": "https://www.empoli.news/news/programma-esiti-giani-e-monni-sanita-toscana-solida-difendiamo-la-sanita-pubblica-122895",
-   "categoria": "sanità",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122891,
-   "titolo": "Empoli, Paolina Mastroberti va in pensione dopo 23 anni di servizio in Comune",
-   "url": "https://www.empoli.news/news/empoli-paolina-mastroberti-va-in-pensione-dopo-23-anni-di-servizio-in-comune-122891",
-   "categoria": "in pensione",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122890,
-   "titolo": "Fucecchio, l'arte delle Infiorate diventa Patrimonio dell'Umanità UNESCO",
-   "url": "https://www.empoli.news/news/fucecchio-larte-delle-infiorate-diventa-patrimonio-dellumanita-unesco-122890",
-   "categoria": "patrimonio unesco",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
