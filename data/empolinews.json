@@ -1,15 +1,29 @@
 {
  "stato": "ok",
  "messaggio": "109 titoli letti",
- "controllo": "2026-12-22T04:14:26+00:00",
+ "controllo": "2026-12-22T11:36:34+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-22T04:14:26+00:00",
+ "ultimo_ok": "2026-12-22T11:36:34+00:00",
  "voci": [
+  {
+   "id": 123213,
+   "titolo": "Empoli, novità per la tariffa dei rifiuti e le attività produttive. Le decisioni del Consiglio comunale",
+   "url": "https://www.empoli.news/news/empoli-novita-per-la-tariffa-dei-rifiuti-e-le-attivita-produttive-le-decisioni-del-consiglio-comunale-123213",
+   "categoria": "consiglio comunale",
+   "visto": "2026-12-22T11:36:34+00:00"
+  },
+  {
+   "id": 123211,
+   "titolo": "Empoli approva il bilancio prima di Natale, nuove assunzioni e investimenti in città",
+   "url": "https://www.empoli.news/news/empoli-approva-il-bilancio-prima-di-natale-nuove-assunzioni-e-investimenti-in-citta-123211",
+   "categoria": "bilancio comunale",
+   "visto": "2026-12-22T11:36:34+00:00"
+  },
   {
    "id": 123203,
    "titolo": "Fucecchio, nuova variante alla via Pistoiese per allontanare i mezzi pesanti dai centri abitati",
@@ -554,20 +568,6 @@
    "titolo": "L'Abc Solettificio Manetti espugna il parquet di Valdelsa 50-70 e continua a correre",
    "url": "https://www.empoli.news/news/labc-solettificio-manetti-espugna-il-parquet-di-valdelsa-50-70-e-continua-a-correre-122923",
    "categoria": "serie c maschile",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122913,
-   "titolo": "Natale a Castelfiorentino, tutto pronto per la grande parata: eventi e iniziative per il commercio locale",
-   "url": "https://www.empoli.news/news/natale-a-castelfiorentino-tutto-pronto-per-la-grande-parata-eventi-e-iniziative-per-il-commercio-locale-122913",
-   "categoria": "natale castellano",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122907,
-   "titolo": "Empoli, Alessio Bianucci sindaco per un giorno: dalla fascia tricolore alle richieste dei cittadini",
-   "url": "https://www.empoli.news/news/empoli-alessio-bianucci-sindaco-per-un-giorno-dalla-fascia-tricolore-alle-richieste-dei-cittadini-122907",
-   "categoria": "cittadinanza attiva",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
