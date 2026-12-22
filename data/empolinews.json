@@ -1,15 +1,36 @@
 {
  "stato": "ok",
  "messaggio": "109 titoli letti",
- "controllo": "2026-12-22T11:36:34+00:00",
+ "controllo": "2026-12-22T18:15:24+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-22T11:36:34+00:00",
+ "ultimo_ok": "2026-12-22T18:15:24+00:00",
  "voci": [
+  {
+   "id": 123225,
+   "titolo": "Dalla Cina a Certaldo, nuove prospettive di collaborazione culturale",
+   "url": "https://www.empoli.news/news/dalla-cina-a-certaldo-nuove-prospettive-di-collaborazione-culturale-123225",
+   "categoria": "collaborazioni internazionali",
+   "visto": "2026-12-22T18:15:24+00:00"
+  },
+  {
+   "id": 123221,
+   "titolo": "Empoli inaugura il 2027 con il Gran Galà lirico di Capodanno",
+   "url": "https://www.empoli.news/news/empoli-inaugura-il-2027-con-il-gran-gala-lirico-di-capodanno-123221",
+   "categoria": "concerto di capodanno",
+   "visto": "2026-12-22T18:15:24+00:00"
+  },
+  {
+   "id": 123217,
+   "titolo": "Empoli, le atlete di Aquatempra portano il Natale ai bambini della Pediatria",
+   "url": "https://www.empoli.news/news/empoli-le-atlete-di-aquatempra-portano-il-natale-ai-bambini-della-pediatria-123217",
+   "categoria": "natale e solidarietà",
+   "visto": "2026-12-22T18:15:24+00:00"
+  },
   {
    "id": 123213,
    "titolo": "Empoli, novità per la tariffa dei rifiuti e le attività produttive. Le decisioni del Consiglio comunale",
@@ -547,27 +568,6 @@
    "titolo": "Empoli, Gherardo Colombo chiude l'edizione 2026 del festival Battiti",
    "url": "https://www.empoli.news/news/empoli-gherardo-colombo-chiude-ledizione-2026-del-festival-battiti-122935",
    "categoria": "cultura della legalità",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122934,
-   "titolo": "Empoli, progetto PIUMA, attivi i box accessibili: più libertà per le persone con disabilità",
-   "url": "https://www.empoli.news/news/empoli-progetto-piuma-attivi-i-box-accessibili-piu-liberta-per-le-persone-con-disabilita-122934",
-   "categoria": "piuma",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122928,
-   "titolo": "San Miniato, torna la Mezza Maratona dell'8 dicembre: le novità della quindicesima edizione",
-   "url": "https://www.empoli.news/news/san-miniato-torna-la-mezza-maratona-dell8-dicembre-le-novita-della-quindicesima-edizione-122928",
-   "categoria": "podismo",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122923,
-   "titolo": "L'Abc Solettificio Manetti espugna il parquet di Valdelsa 50-70 e continua a correre",
-   "url": "https://www.empoli.news/news/labc-solettificio-manetti-espugna-il-parquet-di-valdelsa-50-70-e-continua-a-correre-122923",
-   "categoria": "serie c maschile",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
