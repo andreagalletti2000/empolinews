@@ -1,15 +1,29 @@
 {
  "stato": "ok",
  "messaggio": "109 titoli letti",
- "controllo": "2026-12-23T03:17:44+00:00",
+ "controllo": "2026-12-23T10:34:03+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-23T03:17:44+00:00",
+ "ultimo_ok": "2026-12-23T10:34:03+00:00",
  "voci": [
+  {
+   "id": 123234,
+   "titolo": "Montelupo Fiorentino, da Timenet un regalo di Natale per gli studenti del doposcuola",
+   "url": "https://www.empoli.news/news/montelupo-fiorentino-da-timenet-un-regalo-di-natale-per-gli-studenti-del-doposcuola-123234",
+   "categoria": "solidarietà",
+   "visto": "2026-12-23T10:34:03+00:00"
+  },
+  {
+   "id": 123233,
+   "titolo": "Fucecchio, il Magazzino Solidale è salvo e guarda al futuro con un nuovo progetto",
+   "url": "https://www.empoli.news/news/fucecchio-il-magazzino-solidale-e-salvo-e-guarda-al-futuro-con-un-nuovo-progetto-123233",
+   "categoria": "solidarietà",
+   "visto": "2026-12-23T10:34:03+00:00"
+  },
   {
    "id": 123225,
    "titolo": "Dalla Cina a Certaldo, nuove prospettive di collaborazione culturale",
@@ -554,20 +568,6 @@
    "titolo": "Fucecchio, maxi abbandono di rifiuti sotto il ponte dell'Arno: indagini in corso",
    "url": "https://www.empoli.news/news/fucecchio-maxi-abbandono-di-rifiuti-sotto-il-ponte-dellarno-indagini-in-corso-122940",
    "categoria": "degrado ambientale",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122936,
-   "titolo": "Cèramica 2026, a Montelupo Fiorentino arriva la Fabbrica delle Mani",
-   "url": "https://www.empoli.news/news/ceramica-2026-a-montelupo-fiorentino-arriva-la-fabbrica-delle-mani-122936",
-   "categoria": "eventi natalizi",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122935,
-   "titolo": "Empoli, Gherardo Colombo chiude l'edizione 2026 del festival Battiti",
-   "url": "https://www.empoli.news/news/empoli-gherardo-colombo-chiude-ledizione-2026-del-festival-battiti-122935",
-   "categoria": "cultura della legalità",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
