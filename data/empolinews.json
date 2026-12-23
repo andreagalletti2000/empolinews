@@ -1,15 +1,64 @@
 {
  "stato": "ok",
- "messaggio": "109 titoli letti",
- "controllo": "2026-12-23T10:34:03+00:00",
+ "messaggio": "110 titoli letti",
+ "controllo": "2026-12-23T17:33:34+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-23T10:34:03+00:00",
+ "ultimo_ok": "2026-12-23T17:33:34+00:00",
  "voci": [
+  {
+   "id": 123253,
+   "titolo": "Empoli, un angioletto all'uncinetto e una storia speciale per i bambini della Pediatria",
+   "url": "https://www.empoli.news/news/empoli-un-angioletto-alluncinetto-e-una-storia-speciale-per-i-bambini-della-pediatria-123253",
+   "categoria": "solidarietà in ospedale",
+   "visto": "2026-12-23T17:33:34+00:00"
+  },
+  {
+   "id": 123252,
+   "titolo": "Empolese Valdelsa, Martina Meoli è la nuova segretaria dei Giovani Democratici",
+   "url": "https://www.empoli.news/news/empolese-valdelsa-martina-meoli-e-la-nuova-segretaria-dei-giovani-democratici-123252",
+   "categoria": "gd empolese valdelsa",
+   "visto": "2026-12-23T17:33:34+00:00"
+  },
+  {
+   "id": 123251,
+   "titolo": "Nuovo stadio di Empoli, il Comune risponde al comitato ''Stadio sì ma non così''",
+   "url": "https://www.empoli.news/news/nuovo-stadio-di-empoli-il-comune-risponde-al-comitato-stadio-si-ma-non-cosi-123251",
+   "categoria": "il futuro del castellani",
+   "visto": "2026-12-23T17:33:34+00:00"
+  },
+  {
+   "id": 123243,
+   "titolo": "I presepi di Certaldo arrivano in Senato: la tradizione locale protagonista a Roma",
+   "url": "https://www.empoli.news/news/i-presepi-di-certaldo-arrivano-in-senato-la-tradizione-locale-protagonista-a-roma-123243",
+   "categoria": "presepi e tradizioni",
+   "visto": "2026-12-23T17:33:34+00:00"
+  },
+  {
+   "id": 123241,
+   "titolo": "Empoli rafforza il legame con la Cina: nuove prospettive di collaborazione con Suichang",
+   "url": "https://www.empoli.news/news/empoli-rafforza-il-legame-con-la-cina-nuove-prospettive-di-collaborazione-con-suichang-123241",
+   "categoria": "cooperazione internazionale",
+   "visto": "2026-12-23T17:33:34+00:00"
+  },
+  {
+   "id": 123237,
+   "titolo": "Empoli, torna il Mercato in Centro: come cambia la viabilità domenica 27 dicembre",
+   "url": "https://www.empoli.news/news/empoli-torna-il-mercato-in-centro-come-cambia-la-viabilita-domenica-27-dicembre-123237",
+   "categoria": "viabilità",
+   "visto": "2026-12-23T17:33:34+00:00"
+  },
+  {
+   "id": 123235,
+   "titolo": "San Miniato, scuola e associazioni insieme per educare alla conoscenza del territorio",
+   "url": "https://www.empoli.news/news/san-miniato-scuola-e-associazioni-insieme-per-educare-alla-conoscenza-del-territorio-123235",
+   "categoria": "scuola e territorio",
+   "visto": "2026-12-23T17:33:34+00:00"
+  },
   {
    "id": 123234,
    "titolo": "Montelupo Fiorentino, da Timenet un regalo di Natale per gli studenti del doposcuola",
@@ -519,55 +568,6 @@
    "titolo": "A1, si ribalta una cisterna di GPL: autostrada chiusa tra Valdarno e Incisa-Reggello",
    "url": "https://www.empoli.news/news/a1-si-ribalta-una-cisterna-di-gpl-autostrada-chiusa-tra-valdarno-e-incisa-reggello-122969",
    "categoria": "Video",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122967,
-   "titolo": "L'Use Rosa Scotti batte Napoli e conquista il pass per la Coppa Italia",
-   "url": "https://www.empoli.news/news/luse-rosa-scotti-batte-napoli-e-conquista-il-pass-per-la-coppa-italia-122967",
-   "categoria": "serie a2 femminile",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122960,
-   "titolo": "Empoli, vittoria sfumata nel finale: a Chiavari finisce 1-1 con la Virtus Entella",
-   "url": "https://www.empoli.news/news/empoli-vittoria-sfumata-nel-finale-a-chiavari-finisce-1-1-con-la-virtus-entella-122960",
-   "categoria": "serie b",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122952,
-   "titolo": "Certaldo, spettacolo di downhill urbano tra le vie del borgo medievale",
-   "url": "https://www.empoli.news/news/certaldo-spettacolo-di-downhill-urbano-tra-le-vie-del-borgo-medievale-122952",
-   "categoria": "downhill",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122944,
-   "titolo": "Il Gialloblu Castelfiorentino prosegue inarrestabile la corsa: 49-56 il finale sul campo del Gea",
-   "url": "https://www.empoli.news/news/il-gialloblu-castelfiorentino-prosegue-inarrestabile-la-corsa-49-56-il-finale-sul-campo-del-gea-122944",
-   "categoria": "serie c femminile",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122943,
-   "titolo": "L'Abc Solettificio Manetti espugna Montevarchi 73-81 e porta a casa l'undicesimo successo consecutivo",
-   "url": "https://www.empoli.news/news/labc-solettificio-manetti-espugna-montevarchi-73-81-e-porta-a-casa-lundicesimo-successo-consecutivo-122943",
-   "categoria": "serie c maschile",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122942,
-   "titolo": "L'Use Computer Gross riparte sulle spalle di Saltykov",
-   "url": "https://www.empoli.news/news/luse-computer-gross-riparte-sulle-spalle-di-saltykov-122942",
-   "categoria": "serie b interregionale",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122940,
-   "titolo": "Fucecchio, maxi abbandono di rifiuti sotto il ponte dell'Arno: indagini in corso",
-   "url": "https://www.empoli.news/news/fucecchio-maxi-abbandono-di-rifiuti-sotto-il-ponte-dellarno-indagini-in-corso-122940",
-   "categoria": "degrado ambientale",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
