@@ -1,15 +1,29 @@
 {
  "stato": "ok",
  "messaggio": "109 titoli letti",
- "controllo": "2026-12-24T09:20:54+00:00",
+ "controllo": "2026-12-24T16:39:57+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-24T09:20:54+00:00",
+ "ultimo_ok": "2026-12-24T16:39:57+00:00",
  "voci": [
+  {
+   "id": 123260,
+   "titolo": "Empoli, dal Piano operativo all'Imu fino al futuro della piscina. Ultimo Consiglio comunale dell'anno",
+   "url": "https://www.empoli.news/news/empoli-dal-piano-operativo-allimu-fino-al-futuro-della-piscina-ultimo-consiglio-comunale-dellanno-123260",
+   "categoria": "consiglio comunale",
+   "visto": "2026-12-24T16:39:57+00:00"
+  },
+  {
+   "id": 123257,
+   "titolo": "Fucecchio, nuovo passo avanti per il parcheggio sotterraneo di via Sbrilli",
+   "url": "https://www.empoli.news/news/fucecchio-nuovo-passo-avanti-per-il-parcheggio-sotterraneo-di-via-sbrilli-123257",
+   "categoria": "opere pubbliche",
+   "visto": "2026-12-24T16:39:57+00:00"
+  },
   {
    "id": 123254,
    "titolo": "Il presidente Giani: ''Approvato il bilancio 2027 senza nuove tasse''",
@@ -51,6 +65,13 @@
    "url": "https://www.empoli.news/news/empoli-rafforza-il-legame-con-la-cina-nuove-prospettive-di-collaborazione-con-suichang-123241",
    "categoria": "cooperazione internazionale",
    "visto": "2026-12-23T17:33:34+00:00"
+  },
+  {
+   "id": 123239,
+   "titolo": "Montespertoli, si prepara la Festa del Vino 2027: al via le procedure per partecipare",
+   "url": "https://www.empoli.news/news/montespertoli-si-prepara-la-festa-del-vino-2027-al-via-le-procedure-per-partecipare-123239",
+   "categoria": "eventi e tradizioni",
+   "visto": "2026-12-24T16:39:57+00:00"
   },
   {
    "id": 123237,
@@ -547,27 +568,6 @@
    "titolo": "Empoli, mercati straordinari di Natale il 13 e 20 dicembre: cambia la viabilità",
    "url": "https://www.empoli.news/news/empoli-mercati-straordinari-di-natale-il-13-e-20-dicembre-cambia-la-viabilita-122989",
    "categoria": "modifiche alla viabilità",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122983,
-   "titolo": "Empoli, investita da un'auto: coinvolta una donna di 76 anni",
-   "url": "https://www.empoli.news/news/empoli-investita-da-unauto-coinvolta-una-donna-di-76-anni-122983",
-   "categoria": "incidente",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122979,
-   "titolo": "Cisterna di GPL ribaltata sull'A1: autostrada riaperta in entrambe le direzioni dopo oltre 27 ore",
-   "url": "https://www.empoli.news/news/cisterna-di-gpl-ribaltata-sulla1-autostrada-riaperta-in-entrambe-le-direzioni-dopo-oltre-27-ore-122979",
-   "categoria": "viabilità ripristinata",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122976,
-   "titolo": "SR 429 bis, lavori da rifare: nuova chiusura, traffico interdetto e deviato lungo il vecchio tracciato",
-   "url": "https://www.empoli.news/news/sr-429-bis-lavori-da-rifare-nuova-chiusura-traffico-interdetto-e-deviato-lungo-il-vecchio-tracciato-122976",
-   "categoria": "429 bis",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
