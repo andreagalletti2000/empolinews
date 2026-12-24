@@ -1,14 +1,14 @@
 {
  "stato": "ok",
  "messaggio": "109 titoli letti",
- "controllo": "2026-12-24T16:39:57+00:00",
+ "controllo": "2026-12-24T21:30:31+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-24T16:39:57+00:00",
+ "ultimo_ok": "2026-12-24T21:30:31+00:00",
  "voci": [
   {
    "id": 123260,
