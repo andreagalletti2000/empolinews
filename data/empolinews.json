@@ -1,15 +1,29 @@
 {
  "stato": "ok",
  "messaggio": "109 titoli letti",
- "controllo": "2026-12-26T06:41:47+00:00",
+ "controllo": "2026-12-26T13:43:04+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-26T06:41:47+00:00",
+ "ultimo_ok": "2026-12-26T13:43:04+00:00",
  "voci": [
+  {
+   "id": 123267,
+   "titolo": "Siena piange Jonatan Bartoletti, trovato morto a 45 anni il fantino Scompiglio",
+   "url": "https://www.empoli.news/news/siena-piange-jonatan-bartoletti-trovato-morto-a-45-anni-il-fantino-scompiglio-123267",
+   "categoria": "il mondo del palio in lutto",
+   "visto": "2026-12-26T13:43:04+00:00"
+  },
+  {
+   "id": 123266,
+   "titolo": "Costringeva la compagna a chiedere l'elemosina a Firenze e la picchiava, patteggia un 43enne senese",
+   "url": "https://www.empoli.news/news/costringeva-la-compagna-a-chiedere-lelemosina-a-firenze-e-la-picchiava-patteggia-un-43enne-senese-123266",
+   "categoria": "violenza domestica",
+   "visto": "2026-12-26T13:43:04+00:00"
+  },
   {
    "id": 123260,
    "titolo": "Empoli, dal Piano operativo all'Imu fino al futuro della piscina. Ultimo Consiglio comunale dell'anno",
@@ -554,20 +568,6 @@
    "titolo": "Non prendere mai per oro colato quello che dice l'AI",
    "url": "https://www.empoli.news/news/non-prendere-mai-per-oro-colato-quello-che-dice-lai-122992",
    "categoria": "cybermarket",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122990,
-   "titolo": "Empoli, birdwatching invernale ad Arnovecchio: ultima visita dell'anno",
-   "url": "https://www.empoli.news/news/empoli-birdwatching-invernale-ad-arnovecchio-ultima-visita-dellanno-122990",
-   "categoria": "birdwatching",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122989,
-   "titolo": "Empoli, mercati straordinari di Natale il 13 e 20 dicembre: cambia la viabilità",
-   "url": "https://www.empoli.news/news/empoli-mercati-straordinari-di-natale-il-13-e-20-dicembre-cambia-la-viabilita-122989",
-   "categoria": "modifiche alla viabilità",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
