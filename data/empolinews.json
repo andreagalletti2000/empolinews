@@ -1,15 +1,29 @@
 {
  "stato": "ok",
  "messaggio": "109 titoli letti",
- "controllo": "2026-12-27T07:33:10+00:00",
+ "controllo": "2026-12-27T14:47:22+00:00",
  "pagine": {
   "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-27T07:33:10+00:00",
+ "ultimo_ok": "2026-12-27T14:47:22+00:00",
  "voci": [
+  {
+   "id": 123272,
+   "titolo": "Da Siena a Pistoia, il cordoglio per la morte di Scompiglio: il ricordo delle istituzioni",
+   "url": "https://www.empoli.news/news/da-siena-a-pistoia-il-cordoglio-per-la-morte-di-scompiglio-il-ricordo-delle-istituzioni-123272",
+   "categoria": "scompiglio",
+   "visto": "2026-12-27T14:47:22+00:00"
+  },
+  {
+   "id": 123271,
+   "titolo": "Empoli ricorda il bombardamento di Santo Stefano del 1943, a 83 anni dalla tragedia",
+   "url": "https://www.empoli.news/news/empoli-ricorda-il-bombardamento-di-santo-stefano-del-1943-a-83-anni-dalla-tragedia-123271",
+   "categoria": "26 dicembre 1943",
+   "visto": "2026-12-27T14:47:22+00:00"
+  },
   {
    "id": 123267,
    "titolo": "Siena piange Jonatan Bartoletti, trovato morto a 45 anni il fantino Scompiglio",
@@ -554,20 +568,6 @@
    "titolo": "Empoli-Südtirol, cambia la viabilità nella zona dello stadio: le strade chiuse",
    "url": "https://www.empoli.news/news/empoli-sudtirol-cambia-la-viabilita-nella-zona-dello-stadio-le-strade-chiuse-122999",
    "categoria": "viabilità",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122995,
-   "titolo": "SR 429, terzo lotto tra Castelfiorentino e Certaldo: la Lega incalza Regione e Comune",
-   "url": "https://www.empoli.news/news/sr-429-terzo-lotto-tra-castelfiorentino-e-certaldo-la-lega-incalza-regione-e-comune-122995",
-   "categoria": "sr 429",
-   "visto": "2026-12-09T17:05:51+00:00"
-  },
-  {
-   "id": 122992,
-   "titolo": "Non prendere mai per oro colato quello che dice l'AI",
-   "url": "https://www.empoli.news/news/non-prendere-mai-per-oro-colato-quello-che-dice-lai-122992",
-   "categoria": "cybermarket",
    "visto": "2026-12-09T17:05:51+00:00"
   }
  ]
