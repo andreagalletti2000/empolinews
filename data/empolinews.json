@@ -1,15 +1,29 @@
 {
  "stato": "ok",
- "messaggio": "110 titoli letti",
- "controllo": "2026-12-28T10:31:42+00:00",
+ "messaggio": "101 titoli letti",
+ "controllo": "2026-12-28T21:07:51+00:00",
  "pagine": {
-  "/": 76,
+  "/": 44,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-28T10:31:42+00:00",
+ "ultimo_ok": "2026-12-28T21:07:51+00:00",
  "voci": [
+  {
+   "id": 123287,
+   "titolo": "Empoli, scippo ai danni di un ragazzo con grave disabilità in via Carducci. Fermato un 26enne",
+   "url": "https://www.empoli.news/news/empoli-scippo-ai-danni-di-un-ragazzo-con-grave-disabilita-in-via-carducci-fermato-un-26enne-123287",
+   "categoria": "scippo",
+   "visto": "2026-12-28T21:07:51+00:00"
+  },
+  {
+   "id": 123286,
+   "titolo": "Maltempo di agosto, a Empoli e Vinci contributi fino a 5mila euro per i danni subiti",
+   "url": "https://www.empoli.news/news/maltempo-di-agosto-a-empoli-e-vinci-contributi-fino-a-5mila-euro-per-i-danni-subiti-123286",
+   "categoria": "protezione civile",
+   "visto": "2026-12-28T21:07:51+00:00"
+  },
   {
    "id": 123281,
    "titolo": "Morto Alessandro Falciai, ex presidente del Monte dei Paschi di Siena: aveva 65 anni",
@@ -555,20 +569,6 @@
    "url": "https://www.empoli.news/news/empoli-teatro-il-ferruccio-avanzano-i-lavori-e-prosegue-la-campagna-adotta-una-poltrona-123027",
    "categoria": "cultura e partecipazione",
    "visto": "2026-12-11T12:19:50+00:00"
-  },
-  {
-   "id": 123016,
-   "titolo": "L'Use Computer Gross espugna il campo dell'Ostiense: decisivo Baldacci",
-   "url": "https://www.empoli.news/news/luse-computer-gross-espugna-il-campo-dellostiense-decisivo-baldacci-123016",
-   "categoria": "serie b interregionale",
-   "visto": "2026-12-10T23:39:37+00:00"
-  },
-  {
-   "id": 123013,
-   "titolo": "Certaldo, doppio oro per Rebecca Miele alla Coppa Italia di Inline Freestyle",
-   "url": "https://www.empoli.news/news/certaldo-doppio-oro-per-rebecca-miele-alla-coppa-italia-di-inline-freestyle-123013",
-   "categoria": "inline freestyle",
-   "visto": "2026-12-10T23:39:37+00:00"
   }
  ]
 }
