@@ -1,15 +1,36 @@
 {
  "stato": "ok",
- "messaggio": "101 titoli letti",
- "controllo": "2026-12-29T03:39:35+00:00",
+ "messaggio": "102 titoli letti",
+ "controllo": "2026-12-29T11:38:33+00:00",
  "pagine": {
   "/": 44,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-29T03:39:35+00:00",
+ "ultimo_ok": "2026-12-29T11:38:33+00:00",
  "voci": [
+  {
+   "id": 123305,
+   "titolo": "Cerreto Guidi, raffica di furti e fughe dai Carabinieri: 31enne finisce in carcere",
+   "url": "https://www.empoli.news/news/cerreto-guidi-raffica-di-furti-e-fughe-dai-carabinieri-31enne-finisce-in-carcere-123305",
+   "categoria": "furti",
+   "visto": "2026-12-29T11:38:33+00:00"
+  },
+  {
+   "id": 123304,
+   "titolo": "Empoli, il Consiglio comunale approva il Piano Operativo. Via libera anche alle modifiche al regolamento IMU",
+   "url": "https://www.empoli.news/news/empoli-il-consiglio-comunale-approva-il-piano-operativo-via-libera-anche-alle-modifiche-al-regolamento-imu-123304",
+   "categoria": "consiglio comunale",
+   "visto": "2026-12-29T11:38:33+00:00"
+  },
+  {
+   "id": 123294,
+   "titolo": "Certaldo, la scuola dell'infanzia conquista un prestigioso premio nazionale",
+   "url": "https://www.empoli.news/news/certaldo-la-scuola-dellinfanzia-conquista-un-prestigioso-premio-nazionale-123294",
+   "categoria": "scuola",
+   "visto": "2026-12-29T11:38:33+00:00"
+  },
   {
    "id": 123287,
    "titolo": "Empoli, scippo ai danni di un ragazzo con grave disabilità in via Carducci. Fermato un 26enne",
@@ -547,27 +568,6 @@
    "titolo": "Sequestro di persona ed estorsione: operazione dei Carabinieri anche a Empoli, quattro fermati",
    "url": "https://www.empoli.news/news/sequestro-di-persona-ed-estorsione-operazione-dei-carabinieri-anche-a-empoli-quattro-fermati-123032",
    "categoria": "sequestro di persona",
-   "visto": "2026-12-11T12:19:50+00:00"
-  },
-  {
-   "id": 123030,
-   "titolo": "San Miniato, 22 nuove assunzioni in Comune nel 2026: altre tre entro fine anno",
-   "url": "https://www.empoli.news/news/san-miniato-22-nuove-assunzioni-in-comune-nel-2026-altre-tre-entro-fine-anno-123030",
-   "categoria": "personale comunale",
-   "visto": "2026-12-11T12:19:50+00:00"
-  },
-  {
-   "id": 123029,
-   "titolo": "Fucecchio, la comunità cinese dona 2.600 euro all'associazione Semplicemente Odv",
-   "url": "https://www.empoli.news/news/fucecchio-la-comunita-cinese-dona-2600-euro-allassociazione-semplicemente-odv-123029",
-   "categoria": "solidarietà",
-   "visto": "2026-12-11T12:19:50+00:00"
-  },
-  {
-   "id": 123027,
-   "titolo": "Empoli, teatro Il Ferruccio: avanzano i lavori e prosegue la campagna ''Adotta una Poltrona''",
-   "url": "https://www.empoli.news/news/empoli-teatro-il-ferruccio-avanzano-i-lavori-e-prosegue-la-campagna-adotta-una-poltrona-123027",
-   "categoria": "cultura e partecipazione",
    "visto": "2026-12-11T12:19:50+00:00"
   }
  ]
