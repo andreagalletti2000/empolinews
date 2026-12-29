@@ -1,19 +1,33 @@
 {
  "stato": "ok",
- "messaggio": "102 titoli letti",
- "controllo": "2026-12-29T11:38:33+00:00",
+ "messaggio": "101 titoli letti",
+ "controllo": "2026-12-29T19:06:52+00:00",
  "pagine": {
   "/": 44,
-  "/categoria/news": 55,
+  "/categoria/news": 30,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-29T11:38:33+00:00",
+ "ultimo_ok": "2026-12-29T19:06:52+00:00",
  "voci": [
   {
+   "id": 123310,
+   "titolo": "Empoli, tre giovani di Aquatempra convocati con la Toscana per il Trofeo delle Regioni",
+   "url": "https://www.empoli.news/news/empoli-tre-giovani-di-aquatempra-convocati-con-la-toscana-per-il-trofeo-delle-regioni-123310",
+   "categoria": "trofeo delle regioni",
+   "visto": "2026-12-29T19:06:52+00:00"
+  },
+  {
+   "id": 123309,
+   "titolo": "Empoli approva il nuovo Piano operativo comunale, dal grande parco di Santa Maria ai nuovi parcheggi nelle frazioni",
+   "url": "https://www.empoli.news/news/empoli-approva-il-nuovo-piano-operativo-comunale-dal-grande-parco-di-santa-maria-ai-nuovi-parcheggi-nelle-frazioni-123309",
+   "categoria": "urbanistica",
+   "visto": "2026-12-29T19:06:52+00:00"
+  },
+  {
    "id": 123305,
-   "titolo": "Cerreto Guidi, raffica di furti e fughe dai Carabinieri: 31enne finisce in carcere",
-   "url": "https://www.empoli.news/news/cerreto-guidi-raffica-di-furti-e-fughe-dai-carabinieri-31enne-finisce-in-carcere-123305",
+   "titolo": "Furti d'auto e fughe dai carabinieri tra Cerreto Guidi e Fucecchio, un arresto a Santo Stefano",
+   "url": "https://www.empoli.news/news/furti-dauto-e-fughe-dai-carabinieri-tra-cerreto-guidi-e-fucecchio-un-arresto-a-santo-stefano-123305",
    "categoria": "furti",
    "visto": "2026-12-29T11:38:33+00:00"
   },
@@ -555,20 +569,6 @@
    "url": "https://www.empoli.news/news/il-gialloblu-castelfiorentino-cade-al-palagilardetti-43-45-nellultimo-impegno-interno-del-2026-123050",
    "categoria": "serie c femminile",
    "visto": "2026-12-14T01:11:45+00:00"
-  },
-  {
-   "id": 123037,
-   "titolo": "Montelupo Fiorentino, nuova area pedonale in viale Umberto I dal 21 dicembre",
-   "url": "https://www.empoli.news/news/montelupo-fiorentino-nuova-area-pedonale-in-viale-umberto-i-dal-21-dicembre-123037",
-   "categoria": "area pedonale",
-   "visto": "2026-12-12T05:59:31+00:00"
-  },
-  {
-   "id": 123032,
-   "titolo": "Sequestro di persona ed estorsione: operazione dei Carabinieri anche a Empoli, quattro fermati",
-   "url": "https://www.empoli.news/news/sequestro-di-persona-ed-estorsione-operazione-dei-carabinieri-anche-a-empoli-quattro-fermati-123032",
-   "categoria": "sequestro di persona",
-   "visto": "2026-12-11T12:19:50+00:00"
   }
  ]
 }
