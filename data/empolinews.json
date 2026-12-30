@@ -1,15 +1,22 @@
 {
  "stato": "ok",
  "messaggio": "101 titoli letti",
- "controllo": "2026-12-30T15:11:01+00:00",
+ "controllo": "2026-12-30T23:46:58+00:00",
  "pagine": {
   "/": 44,
-  "/categoria/news": 55,
+  "/categoria/news": 30,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-30T15:11:01+00:00",
+ "ultimo_ok": "2026-12-30T23:46:58+00:00",
  "voci": [
+  {
+   "id": 123321,
+   "titolo": "Maltempo in Toscana, allerta gialla per piogge e mareggiate a San Silvestro",
+   "url": "https://www.empoli.news/news/maltempo-in-toscana-allerta-gialla-per-piogge-e-mareggiate-a-san-silvestro-123321",
+   "categoria": "allerta meteo",
+   "visto": "2026-12-30T23:46:58+00:00"
+  },
   {
    "id": 123310,
    "titolo": "Empoli, tre giovani di Aquatempra convocati con la Toscana per il Trofeo delle Regioni",
@@ -561,13 +568,6 @@
    "titolo": "Use Rosa Scotti, le biancorosse espugnano Ragusa e volano da sole in vetta alla classifica",
    "url": "https://www.empoli.news/news/use-rosa-scotti-le-biancorosse-espugnano-ragusa-e-volano-da-sole-in-vetta-alla-classifica-123051",
    "categoria": "serie a2 femminile",
-   "visto": "2026-12-14T01:11:45+00:00"
-  },
-  {
-   "id": 123050,
-   "titolo": "Il Gialloblu Castelfiorentino cade al PalaGilardetti 43-45 nell'ultimo impegno interno del 2026",
-   "url": "https://www.empoli.news/news/il-gialloblu-castelfiorentino-cade-al-palagilardetti-43-45-nellultimo-impegno-interno-del-2026-123050",
-   "categoria": "serie c femminile",
    "visto": "2026-12-14T01:11:45+00:00"
   }
  ]
