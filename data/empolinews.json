@@ -1,15 +1,29 @@
 {
  "stato": "ok",
- "messaggio": "110 titoli letti",
- "controllo": "2026-12-31T01:48:19+00:00",
+ "messaggio": "101 titoli letti",
+ "controllo": "2026-12-31T08:43:02+00:00",
  "pagine": {
-  "/": 76,
-  "/categoria/news": 55,
+  "/": 44,
+  "/categoria/news": 30,
   "/categoria/sport": 55,
-  "/categoria/cosa-fare": 55
+  "/categoria/cosa-fare": 30
  },
- "ultimo_ok": "2026-12-31T01:48:19+00:00",
+ "ultimo_ok": "2026-12-31T08:43:02+00:00",
  "voci": [
+  {
+   "id": 123327,
+   "titolo": "Tutto pronto per il Capodanno in piazza a Montespertoli: giovedì si balla con i Suzy Q",
+   "url": "https://www.empoli.news/news/tutto-pronto-per-il-capodanno-in-piazza-a-montespertoli-giovedi-si-balla-con-i-suzy-q-123327",
+   "categoria": "capodanno",
+   "visto": "2026-12-31T08:43:02+00:00"
+  },
+  {
+   "id": 123326,
+   "titolo": "Barberino Tavarnelle e Certaldo, due milioni di euro per risanare la frana di Marcialla",
+   "url": "https://www.empoli.news/news/barberino-tavarnelle-e-certaldo-due-milioni-di-euro-per-risanare-la-frana-di-marcialla-123326",
+   "categoria": "frana",
+   "visto": "2026-12-31T08:43:02+00:00"
+  },
   {
    "id": 123321,
    "titolo": "Maltempo in Toscana, allerta gialla per piogge e mareggiate a San Silvestro",
@@ -555,20 +569,6 @@
    "url": "https://www.empoli.news/news/tragedia-per-una-famiglia-di-certaldo-nonna-e-nipotino-muoiono-nello-scontro-tra-auto-e-camper-123057",
    "categoria": "incidente mortale",
    "visto": "2026-12-14T15:35:52+00:00"
-  },
-  {
-   "id": 123054,
-   "titolo": "Empoli, scontro tra due auto sulla SR 429: interviene l’elisoccorso Pegaso",
-   "url": "https://www.empoli.news/news/empoli-scontro-tra-due-auto-sulla-sr-429-interviene-lelisoccorso-pegaso-123054",
-   "categoria": "incidente stradale",
-   "visto": "2026-12-14T01:11:45+00:00"
-  },
-  {
-   "id": 123051,
-   "titolo": "Use Rosa Scotti, le biancorosse espugnano Ragusa e volano da sole in vetta alla classifica",
-   "url": "https://www.empoli.news/news/use-rosa-scotti-le-biancorosse-espugnano-ragusa-e-volano-da-sole-in-vetta-alla-classifica-123051",
-   "categoria": "serie a2 femminile",
-   "visto": "2026-12-14T01:11:45+00:00"
   }
  ]
 }
