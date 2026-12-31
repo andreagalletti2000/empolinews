@@ -1,15 +1,36 @@
 {
  "stato": "ok",
- "messaggio": "101 titoli letti",
- "controllo": "2026-12-31T16:47:03+00:00",
+ "messaggio": "109 titoli letti",
+ "controllo": "2026-12-31T22:23:12+00:00",
  "pagine": {
-  "/": 44,
+  "/": 76,
   "/categoria/news": 55,
-  "/categoria/sport": 30,
+  "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2026-12-31T16:47:03+00:00",
+ "ultimo_ok": "2026-12-31T22:23:12+00:00",
  "voci": [
+  {
+   "id": 123334,
+   "titolo": "Empoli, inaugurata la nuova tribuna di Pagnana intitolata a Carlo Pinto",
+   "url": "https://www.empoli.news/news/empoli-inaugurata-la-nuova-tribuna-di-pagnana-intitolata-a-carlo-pinto-123334",
+   "categoria": "campo di pagnana",
+   "visto": "2026-12-31T22:23:12+00:00"
+  },
+  {
+   "id": 123333,
+   "titolo": "Coppa Toscana, l'Abc Castelfiorentino a caccia del trofeo nella Final Four di Montevarchi",
+   "url": "https://www.empoli.news/news/coppa-toscana-labc-castelfiorentino-a-caccia-del-trofeo-nella-final-four-di-montevarchi-123333",
+   "categoria": "trofeo alfredo piperno",
+   "visto": "2026-12-31T22:23:12+00:00"
+  },
+  {
+   "id": 123332,
+   "titolo": "Empoli, Mantellassi traccia il bilancio del 2026. Nel 2027 allo studio le prime zone 30",
+   "url": "https://www.empoli.news/news/empoli-mantellassi-traccia-il-bilancio-del-2026-nel-2027-allo-studio-le-prime-zone-30-123332",
+   "categoria": "fine anno",
+   "visto": "2026-12-31T22:23:12+00:00"
+  },
   {
    "id": 123327,
    "titolo": "Tutto pronto per il Capodanno in piazza a Montespertoli: giovedì si balla con i Suzy Q",
@@ -547,27 +568,6 @@
    "titolo": "Use Computer Gross, prima sconfitta in casa: La Spezia passa nel finale",
    "url": "https://www.empoli.news/news/use-computer-gross-prima-sconfitta-in-casa-la-spezia-passa-nel-finale-123062",
    "categoria": "serie b interregionale",
-   "visto": "2026-12-14T15:35:52+00:00"
-  },
-  {
-   "id": 123060,
-   "titolo": "Empoli, beffa al 92': ad Avellino finisce 4-3 dopo una partita rocambolesca",
-   "url": "https://www.empoli.news/news/empoli-beffa-al-92-ad-avellino-finisce-4-3-dopo-una-partita-rocambolesca-123060",
-   "categoria": "serie b",
-   "visto": "2026-12-14T15:35:52+00:00"
-  },
-  {
-   "id": 123059,
-   "titolo": "L'Abc Solettificio Manetti supera Us Livorno 81-75 nell'ultimo match casalingo del 2026",
-   "url": "https://www.empoli.news/news/labc-solettificio-manetti-supera-us-livorno-81-75-nellultimo-match-casalingo-del-2026-123059",
-   "categoria": "serie c maschile",
-   "visto": "2026-12-14T15:35:52+00:00"
-  },
-  {
-   "id": 123057,
-   "titolo": "Tragedia per una famiglia di Certaldo: nonna e nipotino muoiono nello scontro tra auto e camper",
-   "url": "https://www.empoli.news/news/tragedia-per-una-famiglia-di-certaldo-nonna-e-nipotino-muoiono-nello-scontro-tra-auto-e-camper-123057",
-   "categoria": "incidente mortale",
    "visto": "2026-12-14T15:35:52+00:00"
   }
  ]
