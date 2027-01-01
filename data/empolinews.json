@@ -1,15 +1,29 @@
 {
  "stato": "ok",
- "messaggio": "100 titoli letti",
- "controllo": "2027-01-01T02:57:39+00:00",
+ "messaggio": "109 titoli letti",
+ "controllo": "2027-01-01T10:34:06+00:00",
  "pagine": {
-  "/": 44,
+  "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2027-01-01T02:57:39+00:00",
+ "ultimo_ok": "2027-01-01T10:34:06+00:00",
  "voci": [
+  {
+   "id": 123336,
+   "titolo": "Al via le Domeniche gratuite nei Musei di Empoli: si parte il 3 gennaio 2027",
+   "url": "https://www.empoli.news/news/al-via-le-domeniche-gratuite-nei-musei-di-empoli-si-parte-il-3-gennaio-2027-123336",
+   "categoria": "musei",
+   "visto": "2027-01-01T10:34:06+00:00"
+  },
+  {
+   "id": 123335,
+   "titolo": "Claudio Bisio torna in Valdelsa: appuntamento a Certaldo",
+   "url": "https://www.empoli.news/news/claudio-bisio-torna-in-valdelsa-appuntamento-a-certaldo-123335",
+   "categoria": "bisio",
+   "visto": "2027-01-01T10:34:06+00:00"
+  },
   {
    "id": 123334,
    "titolo": "Empoli, inaugurata la nuova tribuna di Pagnana intitolata a Carlo Pinto",
@@ -554,20 +568,6 @@
    "titolo": "GEO: cos'è la Generative Engine Optimization e in cosa differisce dalla SEO",
    "url": "https://www.empoli.news/news/geo-cose-la-generative-engine-optimization-e-in-cosa-differisce-dalla-seo-123070",
    "categoria": "cybermarket",
-   "visto": "2026-12-14T15:35:52+00:00"
-  },
-  {
-   "id": 123068,
-   "titolo": "Qualità della vita 2026, Firenze risale di 16 posizioni. Prima in Italia per donne e bambini, ultima per sicurezza",
-   "url": "https://www.empoli.news/news/qualita-della-vita-2026-firenze-risale-di-16-posizioni-prima-in-italia-per-donne-e-bambini-ultima-per-sicurezza-123068",
-   "categoria": "la classifica",
-   "visto": "2026-12-14T15:35:52+00:00"
-  },
-  {
-   "id": 123062,
-   "titolo": "Use Computer Gross, prima sconfitta in casa: La Spezia passa nel finale",
-   "url": "https://www.empoli.news/news/use-computer-gross-prima-sconfitta-in-casa-la-spezia-passa-nel-finale-123062",
-   "categoria": "serie b interregionale",
    "visto": "2026-12-14T15:35:52+00:00"
   }
  ]
