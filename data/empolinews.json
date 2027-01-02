@@ -1,15 +1,36 @@
 {
  "stato": "ok",
- "messaggio": "100 titoli letti",
- "controllo": "2027-01-02T04:43:37+00:00",
+ "messaggio": "108 titoli letti",
+ "controllo": "2027-01-02T11:46:47+00:00",
  "pagine": {
-  "/": 44,
+  "/": 76,
   "/categoria/news": 55,
   "/categoria/sport": 55,
   "/categoria/cosa-fare": 55
  },
- "ultimo_ok": "2027-01-02T04:43:37+00:00",
+ "ultimo_ok": "2027-01-02T11:46:47+00:00",
  "voci": [
+  {
+   "id": 123345,
+   "titolo": "Empoli, dopo il crollo alla scuola di Ponzano gli alunni tornano in classe in due sedi diverse",
+   "url": "https://www.empoli.news/news/empoli-dopo-il-crollo-alla-scuola-di-ponzano-gli-alunni-tornano-in-classe-in-due-sedi-diverse-123345",
+   "categoria": "scuola colombo",
+   "visto": "2027-01-02T11:46:47+00:00"
+  },
+  {
+   "id": 123344,
+   "titolo": "Empoli, gli rubano l'auto alla vigilia di Natale e sei giorni dopo la vede passare in centro",
+   "url": "https://www.empoli.news/news/empoli-gli-rubano-lauto-alla-vigilia-di-natale-e-sei-giorni-dopo-la-vede-passare-in-centro-123344",
+   "categoria": "auto rubata",
+   "visto": "2027-01-02T11:46:47+00:00"
+  },
+  {
+   "id": 123343,
+   "titolo": "Cerreto Guidi, grave incidente nella notte di Capodanno: due feriti in codice rosso",
+   "url": "https://www.empoli.news/news/cerreto-guidi-grave-incidente-nella-notte-di-capodanno-due-feriti-in-codice-rosso-123343",
+   "categoria": "incidente stradale",
+   "visto": "2027-01-02T11:46:47+00:00"
+  },
   {
    "id": 123336,
    "titolo": "Al via le Domeniche gratuite nei Musei di Empoli: si parte il 3 gennaio 2027",
@@ -548,27 +569,6 @@
    "url": "https://www.empoli.news/news/empoli-dopo-il-successo-al-concorso-internazionale-i-giovani-musicisti-tornano-sul-palco-per-note-di-natale-123079",
    "categoria": "tradizione musicale",
    "visto": "2026-12-15T12:12:56+00:00"
-  },
-  {
-   "id": 123078,
-   "titolo": "Empoli, nuovo gattile a Marcignana grazie a un’eredità. Nel 2027 al via i lavori",
-   "url": "https://www.empoli.news/news/empoli-nuovo-gattile-a-marcignana-grazie-a-uneredita-nel-2027-al-via-i-lavori-123078",
-   "categoria": "tutela degli animali",
-   "visto": "2026-12-15T12:12:56+00:00"
-  },
-  {
-   "id": 123073,
-   "titolo": "Certaldo piange il piccolo Mattia D'Urso e la nonna Antonina Scannavino",
-   "url": "https://www.empoli.news/news/certaldo-piange-il-piccolo-mattia-durso-e-la-nonna-antonina-scannavino-123073",
-   "categoria": "il cordoglio",
-   "visto": "2026-12-14T15:35:52+00:00"
-  },
-  {
-   "id": 123070,
-   "titolo": "GEO: cos'è la Generative Engine Optimization e in cosa differisce dalla SEO",
-   "url": "https://www.empoli.news/news/geo-cose-la-generative-engine-optimization-e-in-cosa-differisce-dalla-seo-123070",
-   "categoria": "cybermarket",
-   "visto": "2026-12-14T15:35:52+00:00"
   }
  ]
 }
